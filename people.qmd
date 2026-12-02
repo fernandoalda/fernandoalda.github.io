@@ -5,88 +5,44 @@ format:
       page-layout: full
 ---
 
+<!--
+  NO HACE FALTA EDITAR LAS FICHAS AQUÍ.
+  Las personas se escriben en people.yml; este código las convierte en la página.
+-->
+
+```{r}
+#| include: false
+
+gente <- yaml::read_yaml("people.yml")
+
+ficha <- function(p) {
+  foto <- if (is.null(p[["photo"]])) "images/people/anonymous.png" else p[["photo"]]
+  paste0(
+    "### ", p[["name"]], "\n",
+    "*", p[["role"]], "*\n\n",
+    '::: {.columns align="center"}\n\n',
+    '::: {.column width="25%"}\n',
+    "![](", foto, '){width=100% style="border-radius: 12px;"}\n',
+    ":::\n\n",
+    '::: {.column style="width:75%; padding-left:30px;"}\n',
+    trimws(p[["bio"]]), "\n",
+    ":::\n\n:::\n"
+  )
+}
+
+listar <- function(grupo) {
+  lista <- Filter(function(p) !isTRUE(p[["hidden"]]), gente[[grupo]])
+  cat(paste(vapply(lista, ficha, ""), collapse = "\n---\n\n"))
+}
+```
+
 ## People
 
-### Fernando Alda
-*Principal Investigator*
-
-::: {.columns align="center"}
-
-::: {.column width="25%"}
-![](/images/people/IMG_5739_sq.png){width=100% style="border-radius: 12px;"}
-:::
-
-::: {.column style="width:75%; padding-left:30px;"}
-Fernando is broadly interested in the processes that generate and maintain biological diversity across species and landscapes. His work examines the influence of ecological and geological factors on genetic variation and speciation, spanning levels from genomes to entire ecosystems.
-
-See his [CV](CV.qmd) for more information.
-:::
-:::
-
-::: {.hidden}
-
-### José María  Morales
-*Master's Student (2026–)*
-
-::: {.columns align="center"}
-
-::: {.column width="25%"}
-![](images/people/anonymous.png){width=100% style="border-radius: 12px;"}
-:::
-
-::: {.column style="width:75%; padding-left:30px;"}
-Chema is an MSc student at the Universidad Internacional Menéndez Pelayo. His thesis investigates tissue-specific gene expression in Neotropical electric fishes (Gymnotiformes), comparing patterns across populations and taxonomic groups, from species to families.
-:::
-:::
-
----
-
-### Carmela Sánchez Conde 
-*Master's Student (2026–)*
-
-::: {.columns align="center"}
-
-::: {.column width="25%"}
-![](images/people/anonymous.png){width=100% style="border-radius: 12px;"}
-:::
-
-::: {.column style="width:75%; padding-left:30px;"}
-Carmela is an MSc student at the Universidad Internacional Menéndez Pelayo. Her research compares the diversity and community composition of prokaryotes and endoparasites in fecal samples from populations of specialist and generalist carnivores in Spain.
-:::
-:::
-
----
-
-### Violeta Nieto
-*Master's Student (2026–)*
-
-::: {.columns align="center"}
-
-::: {.column width="25%"}
-![](images/people/anonymous.png){width=100% style="border-radius: 12px;"}
-:::
-
-::: {.column style="width:75%; padding-left:30px;"}
-Violeta is a MSc student at the Universidad Complutense de Madrid. She is investigating microbiome transfer between native and invasive crayfish species, exploring how interactions between host species may shape their associated microbial communities.
-:::
-:::
-
----
-
-### Óscar García Escrihuela  
-*Lab Technician*
-
-::: {.columns align="center"}
-
-::: {.column width="25%"}
-![](images/people/OscarGarcia.jpg){width=100% style="border-radius: 12px;"}
-:::
-
-::: {.column style="width:75%; padding-left:30px;"}
-Óscar holds an MSc in Genetics and Genomics. He is a lab technician and research assistant doing molecular work and metabarcoding data analysis.
-:::
-:::
-:::
+```{r}
+#| echo: false
+#| output: asis
+listar("current")
+```
 
 <br>
 
@@ -102,51 +58,8 @@ If you are curious about these topics, have your own ideas, or want to propose a
 
 ## Past Lab Members
 
-### William Hanson-Regan  
-*Master's Student (2021–2023)*
-
-::: {.columns align="center"}
-
-::: {.column width="25%"}
-![](images/people/WillHansonRegan.jpg){width=100% style="border-radius: 12px;"}
-:::
-
-::: {.column style="width:75%; padding-left:30px;"}
-Will completed a MS studying the drivers of gut microbiome diversity and community structure among native and introduced minnows (genus *Cyprinella*) in the southeastern United States. He is currently a criminal defense consultant, specialized in genetics.
-:::
-
-:::
-
----
-
-### Sebastian Jimenez  
-*Undergraduate Student (2022–2023)*
-
-::: {.columns align="center"}
-
-::: {.column width="25%"}
-![](images/people/SebastianJimenez.png){width=100% style="border-radius: 12px;"}
-:::
-
-::: {.column style="width:75%; padding-left:30px;"}
-Sebastian was an honors undergraduate student working on the characterization and phylogenetic inference of complete mitochondrial genomes of Congo River lamprologine cichlids. Sebastian is now a senior at the University of Tennessee at Chattanooga.
-:::
-
-:::
-
----
-
-### Taya de Blonk  
-*Undergraduate Student (2020–2021)*
-
-::: {.columns align="center"}
-
-::: {.column width="25%"}
-![](images/people/TayadeBlonk.jpg){width=100% style="border-radius: 12px;"}
-:::
-
-::: {.column style="width:75%; padding-left:30px;"}
-Taya was an undergraduate student working on the phylogeography of stonerollers (*Campostoma*) across their distribution range from Mexico to New York. Taya is now a PhD student at North Carolina State University and the North Carolina Museum of Natural Science.
-:::
-
-:::
+```{r}
+#| echo: false
+#| output: asis
+listar("past")
+```

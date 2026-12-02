@@ -17,6 +17,16 @@
 #  no tabuladores, y respeta los de los ejemplos.
 # =====================================================================
 
+- date: 2026-12-02
+  title: "New paper in [Hydrobiologia](https://link.springer.com/article/10.1007/s10750-026-06485-5) led by Diego Elías!"
+  text: |
+    This study uses ultraconserved elements (UCEs) to reconstruct the evolutionary history of the sister genera *Thorichthys* and *Trichromis*, two clades of cichlids from Mexico and Central America.
+
+    We found hidden diversity within *Trichromis salvini*, unclear species boundaries in *Thorichthys*, and the first evidence of ghost introgression in freshwater fishes of the northern Neotropics!
+  images:
+    - file: images/pictures/news/Trichromis_salvini.jpg
+      alt: "Watercolour of the cichlid Trichromis salvini"
+
 - date: 2026-07-27
   title: "Fieldwork for project [**INVAMIBIO**](https://www.irec.es/investigacion/proyectos-de-investigacion/proyecto-invamibio-invasiones-biologicas-y-microbioma/#1773378268992-09d6a76d-cec9) continues!"
   text: |

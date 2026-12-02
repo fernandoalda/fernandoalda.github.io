@@ -1,0 +1,72 @@
+# =====================================================================
+#  PERSONAS DEL LABORATORIO
+#  Cada persona empieza con "- name:". Aparecen en la web en el mismo
+#  orden que aquí.
+#    - Persona nueva: copia la plantilla del final en "current".
+#    - Alguien se va: corta su bloque, pégalo el primero de "past" y
+#      actualiza "role" (años) y "bio" (qué hace ahora).
+#
+#  Campos:
+#    name:    nombre
+#    role:    puesto y años, p. ej. "PhD Student (2027–)"
+#    photo:   ruta de la foto (cuadrada queda mejor). Si no se pone,
+#             sale la silueta anónima
+#    bio:     texto; deja una línea en blanco entre párrafos
+#    hidden:  "hidden: true" para ocultar a alguien sin borrarlo
+# =====================================================================
+
+current:
+  - name: "Fernando Alda"
+    role: "Principal Investigator"
+    photo: "images/people/IMG_5739_sq.png"
+    bio: |
+      Fernando is broadly interested in the processes that generate and maintain biological diversity across species and landscapes. His work examines the influence of ecological and geological factors on genetic variation and speciation, spanning levels from genomes to entire ecosystems.
+
+      See his [CV](CV.qmd) for more information.
+
+  - name: "José María Morales"
+    role: "Master's Student (2026–)"
+    hidden: true
+    bio: |
+      Chema is an MSc student at the Universidad Internacional Menéndez Pelayo. His thesis investigates tissue-specific gene expression in Neotropical electric fishes (Gymnotiformes), comparing patterns across populations and taxonomic groups, from species to families.
+
+  - name: "Carmela Sánchez Conde"
+    role: "Master's Student (2026–)"
+    hidden: true
+    bio: |
+      Carmela is an MSc student at the Universidad Internacional Menéndez Pelayo. Her research compares the diversity and community composition of prokaryotes and endoparasites in fecal samples from populations of specialist and generalist carnivores in Spain.
+
+  - name: "Óscar García Escrihuela"
+    role: "Lab Technician"
+    photo: "images/people/OscarGarcia.jpg"
+    hidden: true
+    bio: |
+      Óscar holds an MSc in Genetics and Genomics. He is a lab technician and research assistant doing molecular work and metabarcoding data analysis.
+
+past:
+  - name: "William Hanson-Regan"
+    role: "Master's Student (2021–2023)"
+    photo: "images/people/WillHansonRegan.jpg"
+    bio: |
+      Will completed a MS studying the drivers of gut microbiome diversity and community structure among native and introduced minnows (genus *Cyprinella*) in the southeastern United States. He is currently a criminal defense consultant, specialized in genetics.
+
+  - name: "Sebastian Jimenez"
+    role: "Undergraduate Student (2022–2023)"
+    photo: "images/people/SebastianJimenez.png"
+    bio: |
+      Sebastian was an honors undergraduate student working on the characterization and phylogenetic inference of complete mitochondrial genomes of Congo River lamprologine cichlids. Sebastian is now a senior at the University of Tennessee at Chattanooga.
+
+  - name: "Taya de Blonk"
+    role: "Undergraduate Student (2020–2021)"
+    photo: "images/people/TayadeBlonk.jpg"
+    bio: |
+      Taya was an undergraduate student working on the phylogeography of stonerollers (*Campostoma*) across their distribution range from Mexico to New York. Taya is now a PhD student at North Carolina State University and the North Carolina Museum of Natural Science.
+
+# ---------------------------------------------------------------------
+#  PLANTILLA (cópiala en "current" y quita los "#")
+# ---------------------------------------------------------------------
+#  - name: "Nombre Apellido"
+#    role: "PhD Student (2027–)"
+#    photo: "images/people/foto.jpg"
+#    bio: |
+#      Texto sobre la persona.
