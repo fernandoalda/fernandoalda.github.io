@@ -1,0 +1,653 @@
+# =====================================================================
+#  PUBLICACIONES DE LA WEB
+#  Cada publicación empieza con "- authors:". Para añadir una nueva,
+#  copia la plantilla del final y pégala la PRIMERA de su sección
+#  (articles, books, popular o datasets). La numeración es automática.
+#
+#  Campos:
+#    authors:  autores tal cual; "Alda, F." se pone en negrita solo
+#    year:     año
+#    title:    título (sin punto final); *cursiva* para especies
+#    journal:  revista (sale en cursiva)
+#    details:  volumen, número y páginas, p. ej. "74(4), 600–621" o "In Press"
+#    doi:      solo el DOI, sin "https://doi.org/", p. ej. "10.1093/sysbio/syaf032"
+#    url:      enlace que se muestra tal cual (lo usan los datasets)
+#    pdf:      ruta del PDF dentro de la carpeta pdfs/
+#    data:     enlace a los datos (Dryad, Zenodo…); muestra el icono de datos
+#    note:     nota al final, p. ej. "^†^equal authorship"
+#    hidden:   pon "hidden: true" para ocultarla sin borrarla
+#  Solo authors, year y title son obligatorios; borra las líneas que no uses.
+#  Deja el texto entre comillas "..." y, si un título lleva comillas dobles,
+#  escríbelas como \"
+# =====================================================================
+
+# ---------------------------------------------------------------------
+#  ARTÍCULOS
+# ---------------------------------------------------------------------
+articles:
+  - authors: "Torgersen, K. T.^†^, Alda, F.^†^, Waltz, B. T., Ribeiro da Silva, L. R., Bernt, M. J., Cassin-Sackett, L., Chakrabarty, P., Albert, J. S."
+    year: 2026
+    title: "Phylogenomic relationships and species delimitation in a diverse clade of Amazonian electric fishes reveal deep phenotypic conservatism and superficial homoplasy"
+    journal: "Available at SSRN"
+    details: "7333700"
+    doi: "10.2139/ssrn.7333700"
+    note: "^†^equal authorship"
+
+  - authors: "Elías, D. J., Alda, F., Betancourt-Resendes, I., Díaz-Flores, A., Domínguez-Domínguez, O., Rodríguez-Machado, S., Velásquez-Velásquez, E., Piller, K. R., Matamoros, W. A., Mochel, S. F., Swagel, K. A., Chakrabarty, P., McMahan, C. D."
+    year: 2026
+    title: "Diversifying the northern Neotropics: Phylogenomics and evolutionary history of the early-diverging herichthyine cichlids *Thorichthys* and *Trichromis*"
+    journal: "Hydrobiologia"
+    details: ""
+    doi: "10.1007/s10750-026-06485-5"
+    pdf: "pdfs/Elíasetal(2026)Hydriobiologia.Diversifying the northern Neotropics. Phylogenomics and evolutionary history of the early-diverging herichthyine cichlids Thorichthys and Trichromis.pdf"
+    data: "https://doi.org/10.5061/dryad.7wm37pw9d"  
+    
+  - authors: "Alda, F., Alter, S. E., Kurata, N. P., Chakrabarty, P., & Stiassny, M. L. J."
+    year: 2025
+    title: "Phylogenomic and population genomic analyses of ultraconserved elements reveal deep coalescence and introgression shaped diversification patterns in lamprologine cichlids of the Congo River"
+    journal: "Systematic Biology"
+    details: "74(4), 600–621"
+    doi: "10.1093/sysbio/syaf032"
+    pdf: "pdfs/Aldaetal(2025)SystBiol.Phylogenomic and population genomic analyses of lamprologine cichlids of the Congo River.pdf"
+    data: "https://doi.org/10.5061/dryad.8931zcs13"
+
+  - authors: "Alda, F., Mendoza-Franco, E. F., Hanson-Regan, W., Reina, R. G., Bermingham, E., & Torchin, M. E."
+    year: 2025
+    title: "Geography is a stronger predictor of diversification of monogenean parasites (Platyhelminthes) than host relatedness in characin fishes of Middle America"
+    journal: "PLoS ONE"
+    details: "20(4), e0316974"
+    doi: "10.1371/journal.pone.0316974"
+    pdf: "pdfs/Aldaetal(2025)PLoSONE.Geography is a stronger predictor of diversification of monogenean parasites than host relatedness in characin fishes of Middle America.pdf"
+
+  - authors: "Hanson‐Regan, W., Leasi, F., & Alda, F."
+    year: 2025
+    title: "Geographical, ecological, and genetic drivers of gut microbial diversity in native and invasive minnows (Leuciscidae: *Cyprinella*)"
+    journal: "Molecular Ecology"
+    details: "34(18), e70011"
+    doi: "10.1111/mec.70011"
+    pdf: "pdfs/Hanson-Reganetal(2025)MolEcol.Drivers of Gut Microbial Diversity in Native and Invasive Minnows.pdf"
+
+  - authors: "Jimenez, S. M., Kurata, N. P., Stiassny, M. L. J., Alter, S. E., Chakrabarty, P., & Alda, F."
+    year: 2025
+    title: "Novel complete mitochondrial genomes of eight riverine *Lamprologus* species (Actinopterygii, Cichlidae) suggest in-situ speciation of the blind cichlid *L. Lethops* in the lower Congo River"
+    journal: "Mitochondrial DNA Part B"
+    details: "10(7), 595–601"
+    doi: "10.1080/23802359.2025.2519212"
+    pdf: "pdfs/Jimenezetal(2025)MtDNAPartB.Novel complete mitochondrial genomes of eight riverine Lamprologus species  Actinopterygii  Cichlidae  suggest in-situ speciation of the blind cichlid.pdf"
+    data: "https://doi.org/10.5281/zenodo.11442789"
+
+  - authors: "Saltonstall, K., Collin, R., Aguilar, C., Alda, F., Baldrich-Mora, L. M., Bravo, V., Castillo, M. F., Castro, S., De León, L. F., Díaz-Ferguson, E., Garcés, H. A., Gómez, E., González, R. G., González-Torres, M. A., Guzman, H. M., Hiller, A., Ibáñez, R., Jaramillo, C., Kaiser, K. L., … Castellanos-Galindo, G."
+    year: 2025
+    title: "A DNA barcode dataset for the aquatic fauna of the Panama Canal: Novel resources for detecting faunal change in the Neotropics"
+    journal: "Data"
+    details: "10(7), 108"
+    doi: "10.3390/data10070108"
+    pdf: "pdfs/Saltonstalletal(2025)Data.A DNA barcode dataset for the aquatic fauna of the Panama Canal.pdf"
+    data: "https://doi.org/10.25573/data.28899749"
+
+  - authors: "De La Hera, I., Alda, F., Ancin, L., Barba, E., Butroe Jauregi, J., Castro, A., Cevidanes, A., Galicia, D., Gosá, A., Elosegi, A., Herrero-Jáuregui, C., Hilario, A., Ibáñez, R., Leorri, E., Martín, B., Olariaga, I., Torres-Sánchez, M., & Webster, B."
+    year: 2024
+    title: "Munibe cumple 75 años: Una visión desde la sección de ciencias naturales"
+    journal: "Munibe"
+    details: "72, 7-19"
+    doi: "10.21630/mcn.2024.72.13"
+    pdf: "pdfs/delaHeraetal(2024)Munibe.Munibe cumple 75 años. Una visión desde la sección de ciencias naturales.pdf"
+
+  - authors: "Domínguez, J. C., Alda, F., Calero-Riestra, M., Olea, P. P., Martínez-Padilla, J., Herranz, J., Oñate, J. J., Santamaría, A., Viñuela, J., García, J. T."
+    year: 2023
+    title: "Genetic footprints of a rapid and large-scale range expansion: the case of cyclic common vole in Spain"
+    journal: "Heredity"
+    details: "130, 381-393"
+    doi: "10.1038/s41437-023-00613-w"
+    pdf: "pdfs/Domínguezetal(2023)Heredity.Genetic footprints of a rapid and large-scale range expansion. The case of cyclic common vole in Spain.pdf"
+
+  - authors: "Elías, D. J., McMahan, C. D., Alda, F., García-Alzate, C., Hart, P. B., & Chakrabarty, P."
+    year: 2023
+    title: "Phylogenomics of trans-Andean tetras of the genus *Hyphessobrycon* Durbin 1908 (Stethaprioninae: Characidae) and colonization patterns of Middle America"
+    journal: "PLoS ONE"
+    details: "18(1), e0279924"
+    doi: "10.1371/journal.pone.0279924"
+    pdf: "pdfs/Elíasetal(2023)PLoSOne.Phylogenomics of trans-Andean tetras of the genus Hyphessobrycon and colonization patterns of Middle America.pdf"
+
+  - authors: "Snead, A., Alda, F."
+    year: 2022
+    title: "Time-series sequences for evolutionary inferences"
+    journal: "Integrative and Comparative Biology"
+    details: "62: 1771-1783"
+    doi: "10.1093/icb/icac146"
+    pdf: "pdfs/Snead&Alda(2022)IntCompBiol.Time-series sequences for evolutionary inferences.pdf"
+
+  - authors: "Hart, P. B., Arnold, R. J., Alda, F., Pietsch, T. W., Kenaley, C. P., Hutchinson, D., Chakrabarty, P."
+    year: 2022
+    title: "The evolutionary relationships of anglerfishes (Lophiiformes) reconstructed using ultraconserved elements"
+    journal: "Molecular Phylogenetics and Evolution"
+    details: "171, 107459"
+    doi: "10.1016/j.ympev.2022.107459"
+    pdf: "pdfs/Hartetal(2022)MPE.Evolutionary relationships of anglerfishes Lophiiformes.pdf"
+    data: "https://datadryad.org/dataset/doi:10.5061/dryad.rbnzs7hd1"
+
+  - authors: "Alda, F., Ludt, W. B., Elías, D. J., McMahan, C. D., & Chakrabarty, P."
+    year: 2021
+    title: "Comparing ultraconserved elements and exons for phylogenomic analyses of Middle American cichlids: When data agree to disagree"
+    journal: "Genome Biology and Evolution"
+    details: "13(8), evab161"
+    doi: "10.1093/gbe/evab161"
+    pdf: "pdfs/Aldaetal(2021)GBE.Comparing ultraconserved elements and exons for phylogenomic analysis of Middle American Cichlids.pdf"
+    data: "https://doi.org/10.5061/dryad.1rn8pk0sh"
+
+  - authors: "García, J., Morán‐Ordóñez, A., García, J. T., Calero‐Riestra, M., Alda, F., Sanz, M., Suárez-Seoane, S."
+    year: 2021
+    title: "Current landscape attributes and landscape stability in breeding grounds explain genetic differentiation in a long‐distance migratory bird"
+    journal: "Animal Conservation"
+    details: "24: 120-134"
+    doi: "10.1093/gbe/evab161"
+    pdf: "pdfs/Garcíaetal(2021)AnimalConservation.Current landscape attributes and landscape stability in breeding grounds explain genetic differentiation in a long distance migratory bird.pdf"
+
+  - authors: "Rossi, N. A., Menchaca-rodriguez, A., Antelo, R., Wilson, B., Mclaren, K., Mazzotti, F., Crespo, R., Wasilewski, J., Alda, F., Doadrio, I., Barrios, T. R., Hekkala, E., Alonso-Tabet, M., Alonso-Giménez, Y., Lopez, M., Espinosa-Lopez, G., Burgess, J., Thorbjarnarson, J. B., Ginsberg, J. R., … Amato, G."
+    year: 2020
+    title: "High levels of population genetic differentiation in the American crocodile *(Crocodylus acutus)*"
+    journal: "PLoS ONE"
+    details: "15(7), e0235288"
+    doi: "10.21203/rs.2.16265/v1"
+    pdf: "pdfs/Rossietal(2020)PLoSOne.High levels of population genetic differentiation in the American crocodile Crocodylus acutus.pdf"
+
+  - authors: "García, J. T., Domínguez-Villaseñor, J., Alda, F., Calero-Riestra, M., Pérez Olea, P., Fargallo, J. A., Martínez-Padilla, J., Herranz, J., Oñate, J. J., Santamaría, A., Motro, Y., Attie, C., Bretagnolle, V., Delibes, J., & Viñuela, J."
+    year: 2020
+    title: "A complex scenario of glacial survival in Mediterranean and continental refugia of a temperate continental vole species *(Microtus arvalis)* in Europe"
+    journal: "Journal of Zoological Systematics and Evolutionary Research"
+    details: "58(1), 459–474"
+    doi: "10.1111/jzs.12323"
+    pdf: "pdfs/Garcíaetal(2020)JZoolSystEvolRes.Complex scenario of glacial survival in Mediterranean and continental refugia of a temperate continental vole species Microtus arvalis.pdf"
+
+  - authors: "Faircloth, B. C., Alda, F., Hoekzema, K., Burns, M. D., Oliveira, C., Albert, J. S., Melo, B. F., Ochoa, L. E., Roxo, F. F., Chakrabarty, P., Sidlauskas, B. L., & Alfaro, M. E."
+    year: 2020
+    title: "A target enrichment bait set for studying relationships among ostariophysan fishes"
+    journal: "Copeia"
+    details: "108(1), 47–60"
+    doi: "10.1643/CG-18-139"
+    pdf: "pdfs/Fairclothetal(2020)Copeia.A target enrichment bait set for studying relationships among ostariophysan fishes.pdf"
+    data: "https://doi.org/10.6084/m9.figshare.7144199.v2"
+
+  - authors: "Moody, E. K., Alda, F., Capps, K. A., Puebla, O., & Turner, B. L."
+    year: 2019
+    title: "Trophic trait evolution explains variation in nutrient excretion stoichiometry among Panamanian armored catfishes (Loricariidae)"
+    journal: "Diversity"
+    details: "11(6), 88–88"
+    doi: "10.3390/d11060088"
+    pdf: "pdfs/Moodyetal(2019)Diversity.Trophic trait evolution Loricariidae.pdf"
+
+  - authors: "Alda, F., Tagliacollo, V. A., Bernt, M. J., Waltz, B. T., Ludt, W. B., Faircloth, B. C., Alfaro, M. E., Albert, J. S., & Chakrabarty, P."
+    year: 2019
+    title: "Resolving deep nodes in an ancient radiation of neotropical fishes in the presence of conflicting signals from incomplete lineage sorting"
+    journal: "Systematic Biology"
+    details: "68(4), 573–593"
+    doi: "10.1093/sysbio/syy085"
+    pdf: "pdfs/Aldaetal(2019)SystBiol.Resolving deep nodes in an ancient radiation of neotropical fishes in the presence of conflicting signals from ILS.pdf"
+    data: "https://doi.org/10.5061/dryad.k57430s"
+
+  - authors: "**Schönhuth, S.**, Gagne, R., Alda, F., Neely, D., Mayden, R., & Blum, M."
+    year: 2018
+    title: "Phylogeography of the widespread creek chub *Semotilus atromaculatus* (Cypriniformes: Leuciscidae)"
+    journal: "Journal of Fish Biology"
+    details: "93(5), 778–791"
+    doi: "10.1111/jfb.13778"
+    pdf: "pdfs/Schönhuthetal(2018)JFB.Phylogeography of the widespread creek chub Semotilus atromaculatus.pdf"
+
+  - authors: "Alda, F., Adams, A. J., Chakrabarty, P., & McMillan, W. O."
+    year: 2018
+    title: "Mitogenomic divergence between three pairs of putative geminate fishes from Panama"
+    journal: "Mitochondrial DNA Part B: Resources"
+    details: "3(1), 1–5"
+    doi: "10.1080/23802359.2017.1413288"
+    pdf: "pdfs/Aldaetal(2018)mtDNAB.Mitogenomic divergence between three pairs of putative geminate fishes from Panama.pdf"
+
+  - authors: "Burress, E. D., Alda, F., Duarte, A., Loureiro, M., Armbruster, J. W., & Chakrabarty, P."
+    year: 2018
+    title: "Phylogenomics of pike cichlids (Cichlidae: *Crenicichla*): The rapid ecological speciation of an incipient species flock"
+    journal: "Journal of Evolutionary Biology"
+    details: "31(1), 14–30"
+    doi: "10.1111/jeb.13196"
+    pdf: "pdfs/Burressetal(2018)JEB.Phylogenomics of pike cichlids Crenicichla the rapid ecological speciation of an incipient species flock.pdf"
+    data: "https://doi.org/10.5061/dryad.7qs13"
+
+  - authors: "Gagne, R. B., Sprehn, C. G., Alda, F., Mcintyre, P. B., Gilliam, J. F., & Blum, M. J."
+    year: 2017
+    title: "Invasion of the Hawaiian Islands by a parasite infecting imperiled stream fishes"
+    journal: "Ecography"
+    details: "41(3), 528–539"
+    doi: "10.1111/ecog.02855"
+    pdf: "pdfs/Gagneetal(2017)Ecography.Invasion of the Hawaiian Islands by a parasite infecting imperiled stream fishes.pdf"
+    data: "https://doi.org/10.5061/dryad.b9h54"
+
+  - authors: "Alda, F., Adams, A. J., McMillan, W. O., Chakrabarty, P."
+    year: 2017
+    title: "Complete mitochondrial genomes of three Neotropical sleeper gobies: *Eleotris amblyopsis*, *Eleotris picta* and *Hemieleotris latifasciata*"
+    journal: "Mitochondrial DNA Part B"
+    details: "2, 747-750"
+    doi: "10.1080/23802359.2017.1390412"
+    pdf: "pdfs/Aldaeta(2017)MtDNAB.Complete mitochondrial genomes of three Neotropical sleeper gobies Eleotris amblyopsis E picta and Hemieleotris latifasciata Gobiiformes Eleotridae.pdf"
+
+  - authors: "Moody, K. N., Gagne, R. B., Heim-Ballew, H., Alda, F., Hain, E. F., Lisi, P. J., Walter, R. P., Higashi, G. R., Hogan, J. D., McIntyre, P. B., Gilliam, J. F., & Blum, M. J."
+    year: 2017
+    title: "Invasion hotspots and ecological saturation of streams across the Hawaiian archipelago"
+    journal: "Cybium"
+    details: "41(2), 528–539"
+    doi: "10.26028/cybium/2017-412-006"
+    pdf: "pdfs/Moodyetal(2017)Cybium.Invasion hotsposts and ecological saturation of streams across the Hawaiian archipelago.pdf"
+
+  - authors: "Chakrabarty, P., Faircloth, B. C., Alda, F., Ludt, W. B., McMahan, C. D., Near, T. J., Dornburg, A., Albert, J. S., Arroyave, J., Stiassny, M. L. J., Sorenson, L., & Alfaro, M. E."
+    year: 2017
+    title: "Phylogenomic systematics of Ostariophysan fishes: Ultraconserved elements support the surprising non-monophyly of Characiformes"
+    journal: "Systematic Biology"
+    details: "66(6), 881–895"
+    doi: "10.1093/sysbio/syx038"
+    pdf: "pdfs/Chakrabartyetal(2017)SystBiol.Phylogenomic systematics of Ostariophysan fishes.pdf"
+    data: "https://doi.org/10.5061/dryad.n9g60"
+
+  - authors: "Peterson, A. C., Ghersi, B. M., Alda, F., Firth, C., Frye, M. J., Bai, Y., Osikowicz, L. M., Riegel, C., Lipkin, W. I., Kosoy, M. Y., & Blum, M. J."
+    year: 2017
+    title: "Rodent-borne *Bartonella* infection varies according to host species within and among cities"
+    journal: "EcoHealth"
+    details: "14(4), 771–782"
+    doi: "10.1007/s10393-017-1291-4"
+    pdf: "pdfs/Petersonetal(2017)EcoHealth.Rodent-borne Bartonella infection varies according to host.pdf"
+
+  - authors: "Le Pendu, J., Abrantes, J., Bertagnoli, S., Guitton, J.-S., Le Gall-Reculé, G., Lopes, A. M., Marchandeau, S., Alda, F., Almeida, T., Célio, A. P., Bárcena, J., Burmakina, G., Blanco, E., Calvete, C., Cavadini, P., Cooke, B., Dalton, K., Mateos, M. D., Deptula, W., … Esteves, P."
+    year: 2017
+    title: "Proposal for a unified classification system and nomenclature of lagoviruses"
+    journal: "Journal of General Virology"
+    details: "98(7), 1658–1666"
+    doi: "10.1099/jgv.0.000840"
+    pdf: "pdfs/LePenduetal(2017)JGenVirol.Proposal for a unified classification of Lagoviruses.pdf"
+
+  - authors: "Alda, F., Gagne, R. B., Walter, R. P., Hogan, J. D., Moody, K. N., Zink, F., Mcintyre, P. B., Gilliam, J. F., & Blum, M. J."
+    year: 2016
+    title: "Colonization and demographic expansion of freshwater fauna across the Hawaiian Archipelago"
+    journal: "Journal of Evolutionary Biology"
+    details: "29(10), 2054–2069"
+    doi: "10.1111/jeb.12929"
+    pdf: "pdfs/Aldaetal(2016)JEB.Colonization and expansion Hawaii freshwater fauna.pdf"
+    data: "https://doi.org/10.5061/dryad.n21f4"
+
+  - authors: "Picq, S., Alda, F., Bermingham, E., & Krahe, R."
+    year: 2016
+    title: "Drift-driven evolution of electric signals in a Neotropical knifefish"
+    journal: "Evolution"
+    details: "70(9), 2134–2144"
+    doi: "10.1111/evo.13010"
+    pdf: "pdfs/Picqetal(2016)Evolution.Drift-driven evolution of electric signals in a Neotropical knifefish.pdf"
+
+  - authors: "Strobel, H. M., Alda, F., Sprehn, C. G., Blum, M. J., & Heins, D. C."
+    year: 2016
+    title: "Geographic and host-mediated population genetic structure in a cestode parasite of the three-spined stickleback"
+    journal: "Biological Journal of the Linnean Society"
+    details: "119(2), 381–396"
+    doi: "10.1111/bij.12826"
+    pdf: "pdfs/Strobeletal(2016)BJLS.Geographic and host mediates genetic structure Schistocephalus solidus.pdf"
+    data: "https://doi.org/10.5061/dryad.b1c06"
+
+  - authors: "Galván-Quesada, S., Doadrio, I., Alda, F., Perdices, A., Reina, R. G., García Varela, M., Hernández, N., Mendoza, A. C., Bermingham, E., & Domínguez-Domínguez, O."
+    year: 2016
+    title: "Molecular phylogeny and biogeography of the amphidromous fish genus *Dormitator* Gill 1861 (Teleostei: Eleotridae)"
+    journal: "PLoS ONE"
+    details: "11(4), e0153538–e0153538"
+    doi: "10.1371/journal.pone.0153538"
+    pdf: "pdfs/Galván-Quesadaetal(2016)PLoSOne.Molecular Phylogeny and Biogeography of the amphidromous fish genus Dormitator.pdf"
+
+  - authors: "Glotzbecker, G. J., Alda, F., Broughton, R. E., Neely, D. A., Mayden, R. L., & Blum, M. J."
+    year: 2016
+    title: "Geographic independence and phylogenetic diversity of red shiner introductions"
+    journal: "Conservation Genetics"
+    details: "17(4), 795–809"
+    doi: "10.1007/s10592-016-0822-9"
+    pdf: "pdfs/Glotzbeckeretal(2016)ConGen.Geographic independece and diversity of red shiner introductions.pdf"
+
+  - authors: "Rossi Lafferriere, N. A., Antelo, R., Alda, F., Mårtensson, D., Hailer, F., Castroviejo-Fisher, S., Ayarzagüena, J., Ginsberg, J. R., Castroviejo, J., Doadrio, I., Vilá, C., & Amato, G."
+    year: 2016
+    title: "Multiple paternity in a reintroduced population of the Orinoco crocodile (*Crocodylus intermedius*) at the El Frío Biological Station, Venezuela"
+    journal: "PLoS ONE"
+    details: "11(3), e0150245–e0150245"
+    doi: "10.1371/journal.pone.0150245"
+    pdf: "pdfs/Rossi Lafferriereetal.(2016)PLoSOne.Multiple paternity in a reintroduced population of the Orinoco crocodile Crocodylus intermedius.pdf"
+
+  - authors: "Rocha, G., Alda, F., Pagés, A., & Merchán, T."
+    year: 2017
+    title: "Experimental transmission of rabbit haemorrhagic disease virus (RHDV) from rabbit to wild mice (*Mus spretus* and *Apodemus sylvaticus*) under laboratory conditions"
+    journal: "Infection, Genetics and Evolution"
+    details: "47, 94–98"
+    doi: "10.1016/j.meegid.2016.11.016"
+    pdf: "pdfs/Rochaetal(2017)InfectionGeneticsEvol.Experimental transmission of rabbit haemorrhagic disease virus (RHDV) from rabbit to wild mice (Mus spretus and Apodemus sylvaticus) under laboratory conditions.pdf"
+
+  - authors: "Bagley, J. C., Alda, F., Breitman, M. F., Bermingham, E., Van Den Berghe, E. P., & Johnson, J. B."
+    year: 2015
+    title: "Assessing species boundaries using multilocus species delimitation in a morphologically conserved group of Neotropical freshwater fishes, the *Poecilia sphenops* species complex (Poeciliidae)"
+    journal: "PLoS ONE"
+    details: "10(4), e0121139"
+    doi: "10.1371/journal.pone.0121139"
+    pdf: "pdfs/Bagleyetal(2015)PLoSONE.Assessing species delimitation in a morphologically conserved group of neotropical freshwater fishes the Poecilia sphenops species complex.pdf"
+    data: "https://doi.org/10.5061/dryad.m1g3v"
+
+  - authors: "Calvo, M.^†^, Alda, F.^†^, Oliverio, M., Templado, J., & Machordom, A."
+    year: 2015
+    title: "Surviving the Messinian Salinity Crisis? Divergence patterns in the genus *Dendropoma* (Gastropoda: Vermetidae) in the Mediterranean Sea"
+    journal: "Molecular Phylogenetics and Evolution"
+    details: "91, 17–26"
+    doi: "10.1016/j.ympev.2015.05.004"
+    pdf: "pdfs/Calvoetal(2015)MPE.Surviving the Messinian Salinity Crisis Divergence patterns Dendropoma.pdf"
+    note: "^†^equal authorship"
+
+  - authors: "Picq, S., Alda, F., Krahe, R., & Bermingham, E."
+    year: 2014
+    title: "Miocene and Pliocene colonization of the Central American Isthmus by the weakly electric fish *Brachyhypopomus occidentalis* (Hypopomidae, Gymnotiformes)"
+    journal: "Journal of Biogeography"
+    details: "41(8), 1520–1532"
+    doi: "10.1111/jbi.12309"
+    pdf: "pdfs/Picqetal(2014)JBiogeo.Miocene and Pliocene colonization of the Central American Isthmus by the weakly electric fish Brachyhypopomus occidentalis.pdf"
+
+  - authors: "Alda, F., & Doadrio, I."
+    year: 2014
+    title: "Spatial genetic structure across a hybrid zone between European rabbit subspecies"
+    journal: "PeerJ"
+    details: "2, e582–e582"
+    doi: "10.7717/peerj.582"
+    pdf: "pdfs/Alda&Doadrio(2014)PeerJ.Spatial genetic structure hybrid zone of rabbit subspecies.pdf"
+
+  - authors: "Alda, F., Picq, S., León, L. F. de, González, R., Walz, H., Bermingham, E., & Krahe, R."
+    year: 2013
+    title: "First record of *Gymnotus henni* (Albert, Crampton and Maldonado, 2003) in Panama: Phylogenetic position and electric signal characterization"
+    journal: "Check List"
+    details: "9(3), 655–659"
+    doi: "10.15560/9.3.655"
+    pdf: "pdfs/Aldaetal(2013)CheckList.First record Gymnotus henni in Panama.pdf"
+
+  - authors: "Alda, F., Reina, R. G., Doadrio, I., & Bermingham, E."
+    year: 2013
+    title: "Phylogeny and biogeography of the *Poecilia sphenops* species complex (Actinopterygii, Poeciliidae) in Central America"
+    journal: "Molecular Phylogenetics and Evolution"
+    details: "66(3), 1011–1026"
+    doi: "10.1016/j.ympev.2012.12.012"
+    pdf: "pdfs/Aldaetal(2013)MPE.Phylogeny and biogeography Poecilia.pdf"
+    data: "https://doi.org/10.5061/dryad.fb280"
+
+  - authors: "Alda, F., García, J., García, J. T., & Suárez-Seoane, S."
+    year: 2013
+    title: "Local genetic structure on breeding grounds of a long-distance migrant passerine: The bluethroat *(Luscinia svecica)* in Spain"
+    journal: "Journal of Heredity"
+    details: "104(1), 36–46"
+    doi: "10.1093/jhered/ess071"
+    pdf: "pdfs/Aldaetal(2013)JHered.Local genetic structure on breeding grounds of a long-distance migrant passerine- The bluethroat (Luscinia svecica) in Spain.pdf"
+
+  - authors: "Alda, F., González, M. A., Olea, P. P., Ena, V., Godinho, R., & Drovetski, S. V."
+    year: 2013
+    title: "Genetic diversity, structure and conservation of the endangered Cantabrian Capercaillie in a unique peripheral habitat"
+    journal: "European Journal of Wildlife Research"
+    details: "59(5), 719–728"
+    doi: "10.1007/s10344-013-0727-6"
+    pdf: "pdfs/Aldaetal(2013)EJWR.Genetic diversity, structure and conservation of the endangered Cantabrian Capercaillie in a unique peripheral habitat.pdf"
+
+  - authors: "Alda, F., Ruiz-López, M. J., García, F. J., Gompper, M. E., Eggert, L. S., & García, J. T."
+    year: 2013
+    title: "Genetic evidence for multiple introduction events of raccoons *(Procyon lotor)* in Spain"
+    journal: "Biological Invasions"
+    details: "15(3), 687–698"
+    doi: "10.1007/s10530-012-0318-6"
+    pdf: "pdfs/Aldaetal(2013)BiolInv.Genetic evidence for multiple introduction events of raccoons (Procyon lotor) in Spain.pdf"
+
+  - authors: "Ornelas-García, C. P., Alda, F., Díaz-Pardo, E., Gutiérrez-Hernández, A., & Doadrio, I."
+    year: 2012
+    title: "Genetic diversity shaped by historical and recent factors in the live-bearing twoline skiffia *Neotoca bilineata*"
+    journal: "Journal of Fish Biology"
+    details: "81(6), 1963–1984"
+    doi: "10.1111/j.1095-8649.2012.03456.x"
+    pdf: "pdfs/Ornelas-Garcíaetal(2012)JFishBiol.Genetic diversity Neotoca bilineata.pdf"
+
+  - authors: "Calero-Riestra, M., Alda, F., Dávila, J. A., & García, J. T."
+    year: 2012
+    title: "Characterization of polymorphic microsatellite loci for the Tawny Pipit *Anthus campestris* and their utility in other steppe birds"
+    journal: "European Journal of Wildlife Research"
+    details: "58(1), 379–383"
+    doi: "10.1007/s10344-011-0580-4"
+    pdf: "pdfs/Calero-Riestraetal(2012)EurJWildlRes.Characterization of polymorphic microsatellite loci for the Tawyny Pipit Anthus campestris.pdf"
+
+  - authors: "Cabezas, P., Alda, F., Macpherson, E., & Machordom, A."
+    year: 2012
+    title: "Genetic characterization of the endangered and endemic anchialine squat lobster *Munidopsis polymorpha* from Lanzarote (Canary Islands): Management implications"
+    journal: "ICES Journal of Marine Science"
+    details: "69(6), 1030–1037"
+    doi: "10.1093/icesjms/fss062"
+    pdf: "pdfs/Cabezasetal(2012)ICESJMarineSci.Genetic characterization of the endangered and endemic anchialine squat lobster Munidopsis polymorpha from Lanzarote.pdf"
+    data: "https://doi.org/10.5061/dryad.17s6621t"
+
+  - authors: "García, J. T., García, F. J., Alda, F., González, J. L., Aramburu, M. J., Cortés, Y., Prieto, B., Pliego, B., Pérez, M., Herrera, J., & García-Román, L."
+    year: 2012
+    title: "Recent invasion and status of the raccoon *(Procyon lotor)* in Spain"
+    journal: "Biological Invasions"
+    details: "14(7), 1305–1310"
+    doi: "10.1007/s10530-011-0157-x"
+    pdf: "pdfs/Garcíaetal(2012)BiolInv.Recent invasion of raccoon in Spain.pdf"
+
+  - authors: "Rodríguez, R., Ramírez, O., Valdiosera, C. E., García, N., Alda, F., Madurell-Malapeira, J., Marmi, J., Doadrio, I., Willerslev, E., Götherström, A., Arsuaga, J. L., Thomas, M. G., Lalueza-Fox, C., & Dalén, L."
+    year: 2011
+    title: "50,000 years of genetic uniformity in the critically endangered Iberian lynx"
+    journal: "Molecular Ecology"
+    details: "20(18), 3785–3795"
+    doi: "10.1111/j.1365-294X.2011.05231.x"
+    pdf: "pdfs/Rodriguezetal(2011)MolEcol.50000 years genetic uniformity iberian lynx.pdf"
+
+  - authors: "Merchán, T., Rocha, G., Alda, F., Silva, E., Thompson, G., Trucios, S. H. de, & Pagés, A."
+    year: 2011
+    title: "Detection of rabbit haemorrhagic disease virus (RHDV) in nonspecific vertebrate hosts sympatric to the European wild rabbit *(Oryctolagus cuniculus)*"
+    journal: "Infection, Genetics and Evolution"
+    details: "11(6), 1469–1474"
+    doi: "10.1016/j.meegid.2011.05.001"
+    pdf: "pdfs/Merchánetal(2011)InfGenEvol.Detection RHDV in micromammals.pdf"
+
+  - authors: "Garcia, J. T., Alda, F., Terraube, J., Mougeot, F., Sternalski, A., Bretagnolle, V., & Arroyo, B."
+    year: 2011
+    title: "Demographic history, genetic structure and gene flow in a steppe-associated raptor species"
+    journal: "BMC Evolutionary Biology"
+    details: "11(1), 333"
+    doi: "10.1186/1471-2148-11-333"
+    pdf: "pdfs/Garcíaetal(2011)BMCEvolBiol.Demographic history genetic structure and gene flow in a steppe associated raptor species.pdf"
+
+  - authors: "Alda, F., Gaitero, T., Suárez, M., Merchán, T., Rocha, G., & Doadrio, I."
+    year: 2010
+    title: "Evolutionary history and molecular epidemiology of rabbit haemorrhagic disease virus in the Iberian Peninsula and Western Europe"
+    journal: "BMC Evolutionary Biology"
+    details: "10(1), 347–347"
+    doi: "10.1186/1471-2148-10-347"
+    pdf: "pdfs/Aldaetal(2010)BMCEvolBiol.Evolutionary history RHDV.pdf"
+
+  - authors: "Alda, F., Sastre, P., De La Cruz-Cardiel, P. J., & Doadrio, I."
+    year: 2011
+    title: "Population genetics of the endangered Cantabrian capercaillie in northern Spain"
+    journal: "Animal Conservation"
+    details: "14(3), 249–260"
+    doi: "10.1111/j.1469-1795.2010.00425.x"
+    pdf: "pdfs/Aldaetal(2011)AnimalCons.Population genetics of the endangered Cantabrian capercaillie in northern Spain.pdf"
+
+  - authors: "Pedraza-Lara, C., Alda, F., Carranza, S., & Doadrio, I."
+    year: 2010
+    title: "Mitochondrial DNA structure of the Iberian populations of the white-clawed crayfish, *Austropotamobius italicus italicus* (Faxon, 1914)"
+    journal: "Molecular Phylogenetics and Evolution"
+    details: "57(1), 327–342"
+    doi: "10.1016/j.ympev.2010.06.007"
+    pdf: "pdfs/Pedraza-Laraetal(2010)MPE.MtDNA structure of Iberian Austropotamobius italicus.pdf"
+
+  - authors: "Alda, F., Gaitero, T., Suárez, M., & Doadrio, I."
+    year: 2009
+    title: "Molecular characterisation and recent evolution of myxoma virus in Spain"
+    journal: "Archives of Virology"
+    details: "154(10), 1659–1670"
+    doi: "10.1007/s00705-009-0494-6"
+    pdf: "pdfs/Aldaetal(2009)ArchVirol.Molecular characterisation myxoma virus in Spain.pdf"
+
+  - authors: "Alda, F., Inogés, J., Alcaraz, L., Oria, J., Aranda, A., & Doadrio, I."
+    year: 2008
+    title: "Looking for the Iberian lynx in central Spain: A needle in a haystack?"
+    journal: "Animal Conservation"
+    details: "11(4), 297–305"
+    doi: "10.1111/j.1469-1795.2008.00185.x"
+    pdf: "pdfs/Aldaetal(2008)AnimalCons.Looking for the Iberian lynx in central Spain a needle in a haystack.pdf"
+
+  - authors: "Domínguez-Domínguez, O., Alda, F., León, G. P.-P. de, García-Garitagoitia, J. L., & Doadrio, I."
+    year: 2008
+    title: "Evolutionary history of the endangered fish *Zoogoneticus quitzeoensis* (Bean, 1898) (Cyprinodontiformes: Goodeidae) using a sequential approach to phylogeography based on mitochondrial and nuclear DNA data"
+    journal: "BMC Evolutionary Biology"
+    details: "8(1), 161–161"
+    doi: "10.1186/1471-2148-8-161"
+    pdf: "pdfs/Domínguez-Domínguezetal(2008)BMCEvolBiol.Evolutionary history of the endangered fish Zoogoneticus quitzoensis using a sequential approach to phylogeography based on mitochondrial and nuclear DNA data.pdf"
+
+  - authors: "Alda, F., Rey, I., & Doadrio, I."
+    year: 2007
+    title: "An improved method of extraction degraded DNA samples from birds and other species"
+    journal: "Ardeola"
+    details: "54(2), 331–334"
+    pdf: "pdfs/Aldaetal(2007)Ardeola.Extraction method.pdf"
+
+  - authors: "Domínguez-Domínguez, O., Boto, L., Alda, F., Pérez-Ponce De León, G., & Doadrio, I."
+    year: 2007
+    title: "Human impacts on drainages of the Mesa Central, Mexico, and its genetic effects on an endangered fish, *Zoogoneticus quitzeoensis*"
+    journal: "Conservation Biology"
+    details: "21(1), 168–180"
+    doi: "10.1111/j.1523-1739.2006.00608.x"
+    pdf: "pdfs/Domínguez-Domínguezetal(2007)ConsBiol.Human impacts on drainages of the Mesa Central Mexico and its genetic impacts on an endangered fish Zoogoneticus quitzoensis.pdf"
+
+
+# ---------------------------------------------------------------------
+#  LIBROS Y CAPÍTULOS DE LIBRO
+# ---------------------------------------------------------------------
+books:
+  - authors: "Agudín, S., Alda, F., El Khadir, N., Fernández, M., García, F., Martínez, M., Moreno-Opo, R., Muñoz, J., Oria, J., San Miguel, A., Barrio, S."
+    year: 2015
+    title: "Actuaciones para el fomento del conejo de monte (coord. Guil, F.) Real Federación Española de Caza- Fundación CBD-Hábitat, Madrid. 2nd Edition"
+
+  - authors: "Agudín, S., Alda, F., El Khadir, N., Fernández, M., García, F., Martínez, M., Moreno-Opo, R., Muñoz, J., Oria, J., San Miguel, A., Barrio, S."
+    year: 2009
+    title: "Actuaciones para el fomento del conejo de monte (coord. Guil F) Real Federación Española de Caza- Fundación CBD-Hábitat, Madrid"
+
+  - authors: "Alda, F., Gaitero, T., Alcaraz, L., Zardoya, R., Doadrio, I., Suárez, M."
+    year: 2007
+    title: "Coevolución de los virus de la mixomatosis y de la enfermedad hemorrágica con el conejo (*Oryctolagus cuniculus* L., 1758) en la Península Ibérica. In: La investigación en los Parques Nacionales (Eds. Ramírez, L., Asensio, B,), pp. 281-291. Ministerio de Medio Ambiente, Madrid"
+
+  - authors: "Alda, F., Doadrio, I., Hernández, M., Muñoz, J., Silvestre, F."
+    year: 2006
+    title: "Gestión genética e inmunológica para el manejo de las traslocaciones y reintroducciones de conejo (*Oryctolagus cuniculus* L., 1758) en España. In: Manual para la gestión del hábitat del lince ibérico (*Lynx pardinus Temminck*) y de su presa principal, el conejo de monte (*Oryctolagus cuniculus* L.) (ed. San Miguel, A.), pp. 217-241. Fundación CBD-Habitat, Madrid"
+
+
+# ---------------------------------------------------------------------
+#  DIVULGACIÓN
+# ---------------------------------------------------------------------
+popular:
+  - authors: "Cabezas, P., Alda, F., Mapherson, E., Machordom, A."
+    year: 2013
+    title: "Un cangrejo ciego que solamente habita en la Isla de Lanzarote: Caracterización genética y estado de conservación del jameíto"
+    journal: "Quercus"
+    details: "326: 36-41"
+
+  - authors: "Gaitero, T., Alda, F., Hernández, N., Suárez, M."
+    year: 2010
+    title: "Caracterización genética y evolución del virus de enfermedad vírica hemorrágica en conejos silvestres"
+    journal: "Laboratorio Veterinario Avelida"
+    details: "52: 1-6"
+
+  - authors: "Cunha, C., Carmona, J. A., Gallardo, M., Gonzalez, G., Perea, S., Alda, F., Boto, L., Doadrio, I."
+    year: 2008
+    title: "Los peces de la cueva PB-1: ¿Especie en proceso de formación o monstruos condenados a desaparacer?"
+    journal: "Bioespeleo"
+    details: "20: 37-39"
+
+  - authors: "Virgós, E., Cabezas-Díaz, S., Lozano, J., Doadrio, I., Alda, F."
+    year: 2006
+    title: "Confirmada la presencia de lince ibérico en el suroeste de Madrid"
+    journal: "Quercus"
+    details: "243: 64"
+
+
+# ---------------------------------------------------------------------
+#  DATASETS
+# ---------------------------------------------------------------------
+datasets:
+  - authors: "Alda, F., Alter, S. E., Kurata, N., Chakrabarty, P., & Stiassny, M."
+    year: 2025
+    title: "Data for: Phylogenomic and population genomic analyses of ultraconserved elements reveal deep coalescence and introgression shaped diversification patterns in Lamprologine cichlids of the Congo River"
+    journal: "Dryad"
+    url: "https://doi.org/10.5061/dryad.8931zcs13"
+
+  - authors: "Jimenez, S. M., Kurata, N. P., Stiassny, M. L. J., Alter, S. E., Chakrabarty, P., & Alda, F."
+    year: 2025
+    title: "Novel complete mitochondrial genomes of eight riverine *Lamprologus* species (Actinopterygii, Cichlidae) suggest in-situ speciation of the blind cichlid *L. Lethops* in the lower Congo River"
+    journal: "Zenodo"
+    url: "https://doi.org/10.5281/zenodo.11442789"
+
+  - authors: "Alda, F., Ludt, W. B., Elías, D. J., McMahan, C. D., & Chakrabarty, P."
+    year: 2021
+    title: "Data from: Comparing ultraconserved elements and exons for phylogenomic analyses of Middle American cichlids: When data agree to disagree"
+    journal: "Dryad"
+    url: "https://doi.org/10.5061/dryad.1rn8pk0sh"
+
+  - authors: "Alda, F., Tagliacollo, V. A., Bernt, M. J., Waltz, B. T., Ludt, W. B., Faircloth, B. C., Alfaro, M. E., Albert, J. S., & Chakrabarty, P."
+    year: 2019
+    title: "Data from: Resolving deep nodes in an ancient radiation of neotropical fishes in the presence of conflicting signals from incomplete lineage sorting"
+    journal: "Dryad"
+    url: "https://doi.org/10.5061/dryad.k57430s"
+
+  - authors: "Burress, E. D., Alda, F., Duarte, A., Loureiro, M., Armbruster, J. W., & Chakrabarty, P."
+    year: 2018
+    title: "Data from: Phylogenomics of pike cichlids (Cichlidae: *Crenicichla*): the rapid evolution and trophic diversification of an incipient species flock"
+    journal: "Dryad"
+    url: "https://doi.org/10.5061/dryad.7qs13"
+
+  - authors: "Chakrabarty, P., Faircloth, B. C., Alda, F., Ludt, W. B., McMahan, C. D., Near, T. J., Dornburg, A., Albert, J. S., Arroyave, J., Stiassny, M. L. J., Sorenson, L., & Alfaro, M. E."
+    year: 2017
+    title: "Data from: Phylogenomic systematics of Ostariophysan fishes: ultraconserved elements support the surprising non-monophyly of Characiformes"
+    journal: "Dryad"
+    url: "https://doi.org/10.5061/dryad.n9g60"
+
+  - authors: "Gagne, R. B., Sprehn, C. G., Alda, F., Mcintyre, P. B., Gilliam, J. F., & Blum, M. J."
+    year: 2017
+    title: "Data from: Invasion of the Hawaiian Islands by a parasite infecting imperiled stream fishes"
+    journal: "Dryad"
+    url: "https://doi.org/10.5061/dryad.b9h54"
+
+  - authors: "Strobel, H. M., Alda, F., Sprehn, C. G., Blum, M. J., & Heins, D. C."
+    year: 2016
+    title: "Data from: Geographic and host-mediated population genetic structure in a cestode parasite of the three-spined stickleback"
+    journal: "Dryad"
+    url: "https://doi.org/10.5061/dryad.b1c06"
+
+  - authors: "Alda, F., Gagne, R. B., Walter, R. P., Hogan, J. D., Moody, K. N., Zink, F., Mcintyre, P. B., Gilliam, J. F., & Blum, M. J."
+    year: 2016
+    title: "Data from: Colonization and demographic expansion of freshwater fauna across the Hawaiian Archipelago"
+    journal: "Dryad"
+    url: "https://doi.org/10.5061/dryad.n21f4"
+
+  - authors: "Bagley, J. C., Alda, F., Breitman, M. F., Bermingham, E., Van Den Berghe, E. P., & Johnson, J. B."
+    year: 2015
+    title: "Data from: Assessing species boundaries using multilocus species delimitation in a morphologically conserved group of Neotropical freshwater fishes, the *Poecilia sphenops* species complex (Poeciliidae)"
+    journal: "Dryad"
+    url: "https://doi.org/10.5061/dryad.m1g3v"
+
+  - authors: "Alda, F., Reina, R. G., Doadrio, I., & Bermingham, E."
+    year: 2013
+    title: "Phylogeny and biogeography of the *Poecilia sphenops* species complex (Actinopterygii, Poeciliidae) in Central America"
+    journal: "Dryad"
+    url: "https://doi.org/10.5061/dryad.fb280"
+
+  - authors: "Cabezas, P., Alda, F., Macpherson, E., & Machordom, A."
+    year: 2012
+    title: "Data from: Genetic characterization of the endangered and endemic anchialine squat lobster *Munidopsis polymorpha* from Lanzarote (Canary Islands): management implications"
+    journal: "Dryad"
+    url: "https://doi.org/10.5061/dryad.17s6621t"
+
+# ---------------------------------------------------------------------
+#  PLANTILLA (cópiala, pégala la primera de su sección y quita los "#")
+# ---------------------------------------------------------------------
+#  - authors: "Apellido, A., Alda, F., & Apellido, B."
+#    year: 2027
+#    title: "Título del artículo"
+#    journal: "Nombre de la revista"
+#    details: "12(3), 100–120"
+#    doi: "10.xxxx/xxxxx"
+#    pdf: "pdfs/Apellidoetal(2027)Revista.Titulo corto.pdf"
+#    data: "https://doi.org/10.5061/dryad.xxxxx"
