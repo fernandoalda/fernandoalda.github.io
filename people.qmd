@@ -24,17 +24,66 @@ See his [CV](CV.qmd) for more information.
 :::
 
 ::: {.hidden}
+
+### José María  Morales
+*Master's Student (2026–)*
+
+::: {.columns align="center"}
+
+::: {.column width="25%"}
+![](images/people/anonymous.png){width=100% style="border-radius: 12px;"}
+:::
+
+::: {.column style="width:75%; padding-left:30px;"}
+Chema is an MSc student at the Universidad Internacional Menéndez Pelayo. His thesis investigates tissue-specific gene expression in Neotropical electric fishes (Gymnotiformes), comparing patterns across populations and taxonomic groups, from species to families.
+:::
+:::
+
+---
+
+### Carmela Sánchez Conde 
+*Master's Student (2026–)*
+
+::: {.columns align="center"}
+
+::: {.column width="25%"}
+![](images/people/anonymous.png){width=100% style="border-radius: 12px;"}
+:::
+
+::: {.column style="width:75%; padding-left:30px;"}
+Carmela is an MSc student at the Universidad Internacional Menéndez Pelayo. Her research compares the diversity and community composition of prokaryotes and endoparasites in fecal samples from populations of specialist and generalist carnivores in Spain.
+:::
+:::
+
+---
+
+### Violeta Nieto
+*Master's Student (2026–)*
+
+::: {.columns align="center"}
+
+::: {.column width="25%"}
+![](images/people/anonymous.png){width=100% style="border-radius: 12px;"}
+:::
+
+::: {.column style="width:75%; padding-left:30px;"}
+Violeta is a MSc student at the Universidad Complutense de Madrid. She is investigating microbiome transfer between native and invasive crayfish species, exploring how interactions between host species may shape their associated microbial communities.
+:::
+:::
+
+---
+
 ### Óscar García Escrihuela  
 *Lab Technician*
 
 ::: {.columns align="center"}
 
 ::: {.column width="25%"}
-![](/images/people/OscarGarcia.jpg){width=100%}
+![](images/people/OscarGarcia.jpg){width=100% style="border-radius: 12px;"}
 :::
 
 ::: {.column style="width:75%; padding-left:30px;"}
-Óscar is a MS in Genetics and Genomics. He is a lab technician and research assistant doing molecular work and metabarcoding data analysis.
+Óscar holds an MSc in Genetics and Genomics. He is a lab technician and research assistant doing molecular work and metabarcoding data analysis.
 :::
 :::
 :::
@@ -59,7 +108,7 @@ If you are curious about these topics, have your own ideas, or want to propose a
 ::: {.columns align="center"}
 
 ::: {.column width="25%"}
-![](/images/people/WillHansonRegan.jpg){width=100% style="border-radius: 12px;"}
+![](images/people/WillHansonRegan.jpg){width=100% style="border-radius: 12px;"}
 :::
 
 ::: {.column style="width:75%; padding-left:30px;"}
@@ -76,7 +125,7 @@ Will completed a MS studying the drivers of gut microbiome diversity and communi
 ::: {.columns align="center"}
 
 ::: {.column width="25%"}
-![](/images/people/SebastianJimenez.png){width=100% style="border-radius: 12px;"}
+![](images/people/SebastianJimenez.png){width=100% style="border-radius: 12px;"}
 :::
 
 ::: {.column style="width:75%; padding-left:30px;"}
@@ -93,7 +142,7 @@ Sebastian was an honors undergraduate student working on the characterization an
 ::: {.columns align="center"}
 
 ::: {.column width="25%"}
-![](/images/people/TayadeBlonk.jpg){width=100% style="border-radius: 12px;"}
+![](images/people/TayadeBlonk.jpg){width=100% style="border-radius: 12px;"}
 :::
 
 ::: {.column style="width:75%; padding-left:30px;"}

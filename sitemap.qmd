@@ -1,0 +1,36 @@
+---
+title: "Site Map"
+format:
+  html:
+    page-layout: full
+---
+
+Here is an overview of all the pages and sections available on the Fernando Alda Lab website:
+
+* **[Home](index.qmd)**
+  * Lab Mission & Overview
+  * Recent Highlights & News
+
+* **[Research](research.qmd)**
+  * Overview of our work on freshwater fishes
+  * Genomics, Systematics, and Biodiversity
+
+* **[Publications](publications.qmd)**
+  * Peer-reviewed articles and lab papers
+
+* **[People](people.qmd)**
+  * Principal Investigator (Fernando Alda)
+  * Current students and researchers
+  * Lab alumni
+
+* **[News](news.qmd)**
+  * Lab updates, field trips, and announcements
+
+* **[Gallery](gallery.qmd)**
+  * Fieldwork and lab photo gallery
+
+* **[Join Us](join.qmd)**
+  * Opportunities for students and researchers
+
+* **[Contact](contact.qmd)**
+  * Get in touch and physical address at MNCN-CSIC, Madrid

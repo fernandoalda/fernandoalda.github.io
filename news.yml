@@ -1,0 +1,50 @@
+# =====================================================================
+#  NOTICIAS DE LA WEB
+#  Para añadir una noticia, copia un bloque (desde "- date:" hasta el
+#  siguiente "- date:") y pégalo ARRIBA DEL TODO. Cambia los datos.
+#  El orden en la web es automático (por fecha, la más reciente arriba).
+#
+#  Campos:
+#    date:    fecha en formato AAAA-MM-DD                  (obligatorio)
+#    title:   título; admite **negrita** y [enlaces](url)  (obligatorio)
+#    text:    texto; deja una línea en blanco entre párrafos
+#    images:  una o varias fotos (file = ruta, alt = descripción breve)
+#    height:  altura en píxeles de las fotos cuando hay varias (por defecto 220)
+#    embed:   código para incrustar un post de Bluesky/X/YouTube
+#    hidden:  pon "hidden: true" para ocultar la noticia sin borrarla
+#
+#  Ojo: la sangría (espacios al inicio de línea) importa. Usa espacios,
+#  no tabuladores, y respeta los de los ejemplos.
+# =====================================================================
+
+- date: 2026-07-27
+  title: "Fieldwork for project [**INVAMIBIO**](https://www.irec.es/investigacion/proyectos-de-investigacion/proyecto-invamibio-invasiones-biologicas-y-microbioma/#1773378268992-09d6a76d-cec9) continues!"
+  text: |
+    Over the past weeks, we've been sampling crayfish populations in rivers and streams.
+
+    The heat and the patience required are worth it if the reward is a great catch 🦞
+  images:
+    - file: images/pictures/news/invamibio_jucar.jpeg
+      alt: "River with nets in the water"
+    - file: images/pictures/news/invamibio_pleniusculus.jpeg
+      alt: "Petri dish with a big crayfish"
+
+- date: 2026-03-19
+  title: "Project [**INVAMIBIO**](https://www.irec.es/investigacion/proyectos-de-investigacion/proyecto-invamibio-invasiones-biologicas-y-microbioma/#1773378268992-09d6a76d-cec9) is up and running!"
+  text: |
+    Funded by the Consejería de Educación, Cultura y Deportes de Castilla-La Mancha (JCCM), the Agencia de Investigación e Innovación, and FEDER, this project explores the role of microbiomes in biological invasions using crayfish as model systems.
+  embed: |
+    <blockquote class="bluesky-embed" data-bluesky-uri="at://did:plc:cpmfpddtejx54d3deszasqvk/app.bsky.feed.post/3mhfqswhnlw26" data-bluesky-cid="bafyreierl4voiurdry3b4h7fd6tf3v5pd6lj3byrq53gfe4sdmpxu5u5em" data-bluesky-embed-color-mode="system"><p lang="">🆕👩‍🔬 El Proyecto #INVAMIBIO explora el papel del #microbioma en la adaptación y éxito de las especies invasoras, utilizando a los cangrejos de río como modelos de estudio ✅ Todos los detalles aquí 👉 https://www.irec.es/noticias/invamibio-descubriendo-papel-microbioma-invasiones-biologicas/<br><br><a href="https://bsky.app/profile/did:plc:cpmfpddtejx54d3deszasqvk/post/3mhfqswhnlw26?ref_src=embed">[image or embed]</a></p>&mdash; Instituto de Investigación en Recursos Cinegéticos (IREC) (<a href="https://bsky.app/profile/did:plc:cpmfpddtejx54d3deszasqvk?ref_src=embed">@irec-csic-uclm.bsky.social</a>) <a href="https://bsky.app/profile/did:plc:cpmfpddtejx54d3deszasqvk/post/3mhfqswhnlw26?ref_src=embed">March 19, 2026 at 11:04 AM</a></blockquote><script async src="https://embed.bsky.app/static/embed.js" charset="utf-8"></script>
+
+# ---------------------------------------------------------------------
+#  PLANTILLA (cópiala, pégala arriba y quita las almohadillas "#")
+# ---------------------------------------------------------------------
+# - date: 2027-01-15
+#   title: "Título de la noticia"
+#   text: |
+#     Primer párrafo.
+#
+#     Segundo párrafo.
+#   images:
+#     - file: images/pictures/news/foto.jpg
+#       alt: "Descripción de la foto"

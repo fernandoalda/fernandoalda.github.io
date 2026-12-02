@@ -9,36 +9,105 @@ page-footer:
 ---
 
 ::: {.text-center}
-![](images/logos/AldaLab_logo_v2.png){width=100%}
-
-### Welcome to the Alda Lab!
-:::
+![](images/logos/AldaLab_logo_v2.png){width=60%}
 
 <br>
 
+#### Welcome to the **Alda Lab** at the **Museo Nacional de Ciencias Naturales** [(MNCN-CSIC)](https://www.mncn.csic.es)
+:::
+ <br>
+
 ::: {.columns}
 
-::: {.column width="40%"}
-![](images/pictures/fishes/Geophagus_3sq.png){width=100%}
-:::
+::: {.column width="55%"}
+ <br>
 
-::: {.column width="60%"}
 #### Our lab seeks to understand the **processes that generate and shape biodiversity**, focusing on the genomics and evolution of freshwater fishes.
+
+
+#### Visit the [Research](research.qmd) page to learn more about our work.
  
-#### See the [Research](research.qmd) page to learn more about our work.
  
- 
-#### If you are interested in [joining](join.qmd) the lab or have any questions, feel free to [get in touch](contact.qmd)!
+#### We welcome students and researchers interested in exploring opportunities to [join](join.qmd) the lab. If you have any questions, feel free to [get in touch](contact.qmd)!
+
+<div class="d-flex flex-wrap align-items-center gap-2" style="margin-top: 1.5rem;">
+  <a href="research.qmd" class="btn btn-sm px-3 text-decoration-none shadow-sm" style="background-color: #325d88; color: #ffffff; border-radius: 6px; font-weight: 500;">Explore our Research</a>
+  
+  <a href="join.qmd" class="btn btn-sm px-3 text-decoration-none" style="background-color: #c7d3e0; color: #325d88; border: 1px solid #325d88; border-radius: 6px; font-weight: 500;">Join the Lab</a>
+  
+  <a href="contact.qmd" class="btn btn-sm px-3 text-decoration-none" style="background-color: transparent; color: #325d88; border: 1px solid #325d88; border-radius: 6px; font-weight: 500;">Get in Touch</a>
+</div>
+
+:::
+
+::: {.column width="5%"}
+:::
+
+::: {.column width="40%"}
+![](images/pictures/fishes/Geophagus_3.png){width=100%}
 :::
 
 
 :::
 
- <br>
+::: {.hidden}
+<br><br>
 
- <br>
+---
+
+<h3 class="fw-bold mb-4">Recent Highlights</h3>
+
+::: {.columns}
+
+::: {.column width="32%"}
+<div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden bg-light">
+  ![](images/pictures/your_image_1.jpg){width=100% class="card-img-top" style="height: 160px; object-fit: cover;"}
+  <div class="card-body">
+    <h5 class="card-title fw-bold">New Publication on Cichlid Genomes</h5>
+    <p class="card-text text-muted small">Our latest study on genomic evolution in cichlid fishes has been published in *Molecular Biology and Evolution*.</p>
+    <a href="publications.qmd" class="text-decoration-none fw-semibold small">Read more →</a>
+  </div>
+</div>
+:::
+
+::: {.column width="2%"}
+:::
+
+::: {.column width="32%"}
+<div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden bg-light">
+  ![](images/pictures/your_image_2.jpg){width=100% class="card-img-top" style="height: 160px; object-fit: cover;"}
+  <div class="card-body">
+    <h5 class="card-title fw-bold">Fieldwork in the Amazon</h5>
+    <p class="card-text text-muted small">The lab recently completed a successful sampling trip in South America collecting freshwater specimens.</p>
+    <a href="gallery.qmd" class="text-decoration-none fw-semibold small">View gallery →</a>
+  </div>
+</div>
+:::
+
+::: {.column width="2%"}
+:::
+
+::: {.column width="32%"}
+<div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden bg-light">
+  ![](images/pictures/your_image_3.jpg){width=100% class="card-img-top" style="height: 160px; object-fit: cover;"}
+  <div class="card-body">
+    <h5 class="card-title fw-bold">Welcome New Students</h5>
+    <p class="card-text text-muted small">We are thrilled to welcome new graduate and undergraduate researchers joining the lab this semester.</p>
+    <a href="news.qmd" class="text-decoration-none fw-semibold small">Read updates →</a>
+  </div>
+</div>
+:::
+
+:::
+:::
+
+<br><br>
 
 
 ::: {.text-center}
-![](images/logos/Logo_irec_patronos.png){width=80%}
+![](images/logos/logo_csic_mncn.png){width=80%}
+:::
+
+::: {.text-center .text-muted .small}
+Alda Lab • Museo Nacional de Ciencias Naturales (MNCN-CSIC) • Madrid, Spain • [Site map](sitemap.qmd)
 :::

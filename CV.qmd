@@ -12,7 +12,7 @@ format:
 ::: {.text-center}
 ## Curriculum Vitae  
 ### Fernando Alda {.unnumbered}  
-#### Spanish National Research Council (CSIC)
+#### Museo Nacional de Ciencias Naturales (MNCN-CSIC)
 
 :::{#contact}
 ##### <i class="fa-brands fa-google-scholar"></i> [Google Scholar](https://scholar.google.es/citations?user=pqNxZC8AAAAJ&hl=en) &nbsp; | &nbsp; <i class="fa-brands fa-researchgate fa-lg"></i>  [ResearchGate](https://www.researchgate.net/profile/Fernando-Alda/research) &nbsp; | &nbsp; <i class="ai ai-orcid"></i> [ORCiD](https://orcid.org/0000-0002-6858-9566)
@@ -32,9 +32,9 @@ format:
 
 ::: {.column width="85%"}
 Tenured Scientist (Científico Titular CSIC)	 
-Institute for Game and Wildlife Research (IREC)  
+Museo Nacional de Ciencias Naturales (MNCN)  
 Spanish National Research Council (CSIC)  
-Ciudad Real, Spain
+Madrid, Spain
 :::
 :::
 
@@ -246,6 +246,8 @@ Pamplona, Spain
 --- 
 
 #### Instructor of Record
+* 2026
+    + *Conservación de la Biodiversidad y Genética de la Conservación*. Máster Universitario en Investigación Básica y Aplicada en Fauna Silvestre (MUIBAF) Universidad de Castilla La Mancha. Spring 2026.
 
 * 2023
     + *Genetics* (BIOL3250). University of Tennessee at Chattanooga. Spring 2023.  
@@ -365,6 +367,9 @@ Guest Lecturer
 #### Contributions to congresses and symposia
 
 ¶Supervised undergraduate student, §Supervised graduate student 
+
+* 2026
+    + Elías DJ, **Alda F**, McMahan C. The role of species age and distribution size in shaping genetic diversity in Neotropical freshwater systems. Joint Meeting of Ichthyologists and Herpetologists, New Orleans LA, USA. July 9th-12th 2026.
 
 * 2025
     + **Alda F**, Alter SE, Kurata N, Chakrabarty P, Stiassny MLJ. Navigating the evolutionary rapids of Congo River cichlids: Deep coalescence and introgression-shaped speciation in lamprologines. Joint Meeting of Ichthyologists and Herpetologists, St. Paul MN, USA. July 9th-13th 2025.

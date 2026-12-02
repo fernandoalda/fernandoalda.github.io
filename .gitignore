@@ -10,3 +10,6 @@ _site/
 .DS_Store
 
 **/*.quarto_ipynb
+
+# Copias de seguridad locales
+_old/

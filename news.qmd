@@ -5,57 +5,63 @@ format:
       page-layout: full
 ---
 
+<!--
+  NO HACE FALTA EDITAR ESTE ARCHIVO.
+  Las noticias se escriben en news.yml; este código las convierte en la página.
+-->
 
-::: {.news-item}
-::: {.columns}
-::: {.column width="50%"}
-<div class="news-date">
-19 Mar 2026
-</div>
+```{r}
+#| echo: false
+#| output: asis
 
-##### Project [**INVAMIBIO**](https://www.irec.es/investigacion/proyectos-de-investigacion/proyecto-invamibio-invasiones-biologicas-y-microbioma/#1773378268992-09d6a76d-cec9) is up and running!
+news <- yaml::read_yaml("news.yml")
 
-Funded by the Consejería de Educación, Cultura y Deportes de Castilla-La Mancha (JCCM), the Agencia de Investigación e Innovación, and FEDER, this project explores the role of microbiomes in biological invasions using crayfish as model systems.
-:::
+# Quitar las noticias ocultas
+news <- Filter(function(n) !isTRUE(n$hidden), news)
 
-::: {.column width="50%"}
-<blockquote class="bluesky-embed" data-bluesky-uri="at://did:plc:cpmfpddtejx54d3deszasqvk/app.bsky.feed.post/3mhfqswhnlw26" data-bluesky-cid="bafyreierl4voiurdry3b4h7fd6tf3v5pd6lj3byrq53gfe4sdmpxu5u5em" data-bluesky-embed-color-mode="system"><p lang="">🆕👩‍🔬 El Proyecto #INVAMIBIO explora el papel del #microbioma en la adaptación y éxito de las especies invasoras, utilizando a los cangrejos de río como modelos de estudio ✅
+# Ordenar por fecha, de la más reciente a la más antigua
+fechas <- as.Date(vapply(news, function(n) as.character(n$date), ""))
+news <- news[order(fechas, decreasing = TRUE)]
 
-Todos los detalles aquí 👉 https://www.irec.es/noticias/invamibio-descubriendo-papel-microbioma-invasiones-biologicas/<br><br><a href="https://bsky.app/profile/did:plc:cpmfpddtejx54d3deszasqvk/post/3mhfqswhnlw26?ref_src=embed">[image or embed]</a></p>&mdash; Instituto de Investigación en Recursos Cinegéticos (IREC) (<a href="https://bsky.app/profile/did:plc:cpmfpddtejx54d3deszasqvk?ref_src=embed">@irec-csic-uclm.bsky.social</a>) <a href="https://bsky.app/profile/did:plc:cpmfpddtejx54d3deszasqvk/post/3mhfqswhnlw26?ref_src=embed">March 19, 2026 at 11:04 AM</a></blockquote><script async src="https://embed.bsky.app/static/embed.js" charset="utf-8"></script>
-:::
-:::
-:::
+# Fecha en formato "27 Jul 2026"
+formatear_fecha <- function(d) {
+  d <- as.Date(as.character(d))
+  paste(as.integer(format(d, "%d")), month.abb[as.integer(format(d, "%m"))], format(d, "%Y"))
+}
 
+# Bloque de imágenes: una sola a ancho completo; varias, en fila y todas
+# con la misma altura (por defecto 220px; se cambia con "height:" en news.yml)
+bloque_imagenes <- function(imgs, altura = NULL) {
+  img_md <- vapply(imgs, function(i) {
+    sprintf('![](%s){fig-alt="%s"}', i$file, if (is.null(i$alt)) "" else i$alt)
+  }, "")
+  if (length(img_md) == 1) return(sub("}$", ' width="100%"}', img_md))
+  estilo <- if (is.null(altura)) "" else sprintf(' style="--alto-foto: %spx"', altura)
+  paste0("::: {.news-photos", estilo, "}\n", paste(img_md, collapse = " "), "\n:::")
+}
 
-::: {.content-hidden}
-Stacked format, instead of two-column format
+for (n in news) {
+  tiene_lateral <- length(n$images) > 0 || !is.null(n$embed)
 
-::: {.news-item}
+  cuerpo <- paste0(
+    '<div class="news-date">\n', formatear_fecha(n$date), '\n</div>\n\n',
+    '##### ', n$title, '\n\n',
+    if (!is.null(n$text)) n$text else ""
+  )
 
-<div class="news-date">
-19 Mar 2026
-</div>
-
-##### Project INVAMIBIO is up and running!
-
-Funded by the Consejería de Educación, Cultura y Deportes de Castilla-La Mancha (JCCM), the Agencia de Investigación e Innovación, and FEDER, this project explores the role of microbiomes in biological invasions using crayfish as model systems.
-
-<div class="news-embed">
-  <blockquote class="bluesky-embed"
-    data-bluesky-uri="at://did:plc:cpmfpddtejx54d3deszasqvk/app.bsky.feed.post/3mhfqswhnlw26">
-  </blockquote>
-  <script async src="https://embed.bsky.app/static/embed.js"></script>
-</div>
-
-:::
-
-
-
-For tweets or text blocks that I want to crop and add a scroll bar
-
-::: {.column width="40%" style="max-height: 200px; overflow-y: auto;"}
-<blockquote class="bluesky-embed" data-bluesky-uri="at://did:plc:cpmfpddtejx54d3deszasqvk/app.bsky.feed.post/3mhfqswhnlw26" data-bluesky-cid="bafyreierl4voiurdry3b4h7fd6tf3v5pd6lj3byrq53gfe4sdmpxu5u5em" data-bluesky-embed-color-mode="system"><p lang="">🆕👩‍🔬 El Proyecto #INVAMIBIO explora el papel del #microbioma en la adaptación y éxito de las especies invasoras, utilizando a los cangrejos de río como modelos de estudio ✅
-
-Todos los detalles aquí 👉 https://www.irec.es/noticias/invamibio-descubriendo-papel-microbioma-invasiones-biologicas/<br><br><a href="https://bsky.app/profile/did:plc:cpmfpddtejx54d3deszasqvk/post/3mhfqswhnlw26?ref_src=embed">[image or embed]</a></p>&mdash; Instituto de Investigación en Recursos Cinegéticos (IREC) (<a href="https://bsky.app/profile/did:plc:cpmfpddtejx54d3deszasqvk?ref_src=embed">@irec-csic-uclm.bsky.social</a>) <a href="https://bsky.app/profile/did:plc:cpmfpddtejx54d3deszasqvk/post/3mhfqswhnlw26?ref_src=embed">March 19, 2026 at 11:04 AM</a></blockquote><script async src="https://embed.bsky.app/static/embed.js" charset="utf-8"></script>
-:::
-:::
+  cat("::: {.news-item}\n")
+  if (tiene_lateral) {
+    lateral <- if (!is.null(n$embed)) {
+      # Forzar el post incrustado en modo claro
+      gsub('data-bluesky-embed-color-mode="[a-z]+"', 'data-bluesky-embed-color-mode="light"', n$embed)
+    } else {
+      bloque_imagenes(n$images, n$height)
+    }
+    cat('::: {.columns}\n::: {.column width="50%"}\n', cuerpo, '\n:::\n\n',
+        '::: {.column width="50%"}\n', lateral, '\n:::\n:::\n', sep = "")
+  } else {
+    cat(cuerpo, "\n")
+  }
+  cat(":::\n\n")
+}
+```

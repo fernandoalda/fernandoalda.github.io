@@ -1,5 +1,10 @@
 /* css styles */
 
+/* Mantener siempre el modo claro, aunque el ordenador esté en modo oscuro */
+:root {
+  color-scheme: light only;
+}
+
 /* Navbar background color */
 .quarto-navbar-wrapper {
   background-color: #4B7C8F;
@@ -80,4 +85,19 @@ main h4 {
   margin-top: 20px;
   border-radius: 10px;
   overflow: hidden;
+}
+
+/* Varias fotos en una noticia: en fila y con la misma altura */
+.news-photos p {
+  display: flex;
+  gap: 8px;
+  margin: 0;
+}
+
+.news-photos img {
+  flex: 1 1 0;
+  min-width: 0;
+  height: var(--alto-foto, 220px);
+  object-fit: cover;      /* recorta los bordes para igualar la altura */
+  border-radius: 6px;
 }
