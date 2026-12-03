@@ -31,11 +31,11 @@ page-footer:
 #### We welcome students and researchers interested in exploring opportunities to [join](join.qmd) the lab. If you have any questions, feel free to [get in touch](contact.qmd)!
 
 <div class="d-flex flex-wrap align-items-center gap-2" style="margin-top: 1.5rem;">
-  <a href="research.qmd" class="btn btn-sm px-3 text-decoration-none shadow-sm" style="background-color: #325d88; color: #ffffff; border-radius: 6px; font-weight: 500;">Explore our Research</a>
+  <a href="research.qmd" class="btn btn-sm px-3 text-decoration-none shadow-sm" style="background-color: #3D7184; color: #ffffff; border-radius: 6px; font-weight: 500;">Explore our Research</a>
   
-  <a href="join.qmd" class="btn btn-sm px-3 text-decoration-none" style="background-color: #c7d3e0; color: #325d88; border: 1px solid #325d88; border-radius: 6px; font-weight: 500;">Join the Lab</a>
+  <a href="join.qmd" class="btn btn-sm px-3 text-decoration-none" style="background-color: #d6e5eb; color: #3D7184; border: 1px solid #3D7184; border-radius: 6px; font-weight: 500;">Join the Lab</a>
   
-  <a href="contact.qmd" class="btn btn-sm px-3 text-decoration-none" style="background-color: transparent; color: #325d88; border: 1px solid #325d88; border-radius: 6px; font-weight: 500;">Get in Touch</a>
+  <a href="contact.qmd" class="btn btn-sm px-3 text-decoration-none" style="background-color: transparent; color: #3D7184; border: 1px solid #3D7184; border-radius: 6px; font-weight: 500;">Get in Touch</a>
 </div>
 
 :::
@@ -50,55 +50,56 @@ page-footer:
 
 :::
 
-::: {.hidden}
-<br><br>
+<br>
 
----
+### Latest news
 
-<h3 class="fw-bold mb-4">Recent Highlights</h3>
+```{r}
+#| echo: false
+#| output: asis
 
-::: {.columns}
+# Las 3 noticias más recientes de news.yml (no hace falta editar esto)
+news <- yaml::read_yaml("news.yml")
+news <- Filter(function(n) !isTRUE(n[["hidden"]]), news)
+fechas <- as.Date(vapply(news, function(n) as.character(n[["date"]]), ""))
+news <- head(news[order(fechas, decreasing = TRUE)], 3)
 
-::: {.column width="32%"}
-<div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden bg-light">
-  ![](images/pictures/your_image_1.jpg){width=100% class="card-img-top" style="height: 160px; object-fit: cover;"}
-  <div class="card-body">
-    <h5 class="card-title fw-bold">New Publication on Cichlid Genomes</h5>
-    <p class="card-text text-muted small">Our latest study on genomic evolution in cichlid fishes has been published in *Molecular Biology and Evolution*.</p>
-    <a href="publications.qmd" class="text-decoration-none fw-semibold small">Read more →</a>
-  </div>
-</div>
-:::
+formatear_fecha <- function(d) {
+  d <- as.Date(as.character(d))
+  paste(as.integer(format(d, "%d")), month.abb[as.integer(format(d, "%m"))], format(d, "%Y"))
+}
+# Quitar enlaces y negritas (la tarjeta entera ya lleva a News)
+limpiar <- function(x) gsub("\\*\\*", "", gsub("\\[([^]]+)\\]\\([^)]+\\)", "\\1", x))
+# Primer párrafo, recortado a ~150 caracteres sin cortar palabras
+resumen <- function(texto, max = 150) {
+  if (is.null(texto)) return("")
+  p <- trimws(limpiar(strsplit(texto, "\n\\s*\n")[[1]][1]))
+  if (nchar(p) > max) {
+    p <- paste0(sub("\\s+\\S*$", "", substr(p, 1, max)), "…")
+    # no dejar una cursiva sin cerrar
+    if (lengths(regmatches(p, gregexpr("\\*", p))) %% 2 == 1) p <- sub("\\*([^*]*)$", "\\1", p)
+  }
+  gsub("\n", " ", p)
+}
 
-::: {.column width="2%"}
-:::
+cat("::: {.news-cards}\n")
+for (n in news) {
+  foto <- if (!is.null(n[["thumbnail"]])) n[["thumbnail"]] else if (length(n[["images"]]) > 0) n[["images"]][[1]][["file"]] else NULL
+  cabecera <- if (!is.null(foto)) paste0("![](", foto, ")") else
+    "::: {.news-card-sinfoto}\n![](images/logos/Lab_logo_basic2_webnavbar_v2.png)\n:::"
+  cat("::: {.news-card}\n", cabecera, "\n\n",
+      "::: {.news-card-body}\n",
+      '<div class="news-date">', formatear_fecha(n[["date"]]), "</div>\n\n",
+      "[", limpiar(n[["title"]]), "]{.news-card-title}\n\n",
+      resumen(n[["text"]]), "\n\n",
+      "[[Read more →](news.qmd)]{.news-card-more}\n",
+      ":::\n:::\n\n", sep = "")
+}
+cat(":::\n")
+```
 
-::: {.column width="32%"}
-<div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden bg-light">
-  ![](images/pictures/your_image_2.jpg){width=100% class="card-img-top" style="height: 160px; object-fit: cover;"}
-  <div class="card-body">
-    <h5 class="card-title fw-bold">Fieldwork in the Amazon</h5>
-    <p class="card-text text-muted small">The lab recently completed a successful sampling trip in South America collecting freshwater specimens.</p>
-    <a href="gallery.qmd" class="text-decoration-none fw-semibold small">View gallery →</a>
-  </div>
-</div>
-:::
-
-::: {.column width="2%"}
-:::
-
-::: {.column width="32%"}
-<div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden bg-light">
-  ![](images/pictures/your_image_3.jpg){width=100% class="card-img-top" style="height: 160px; object-fit: cover;"}
-  <div class="card-body">
-    <h5 class="card-title fw-bold">Welcome New Students</h5>
-    <p class="card-text text-muted small">We are thrilled to welcome new graduate and undergraduate researchers joining the lab this semester.</p>
-    <a href="news.qmd" class="text-decoration-none fw-semibold small">Read updates →</a>
-  </div>
-</div>
-:::
-
-:::
+::: {.text-end}
+[All news →](news.qmd)
 :::
 
 <br><br>

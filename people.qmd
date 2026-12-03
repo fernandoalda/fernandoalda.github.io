@@ -1,5 +1,6 @@
 ---
 title: ""
+pagetitle: "People"
 format:
    html:
       page-layout: full
@@ -21,7 +22,7 @@ ficha <- function(p) {
     "### ", p[["name"]], "\n",
     "*", p[["role"]], "*\n\n",
     '::: {.columns align="center"}\n\n',
-    '::: {.column width="25%"}\n',
+    '::: {.column .person-photo width="25%"}\n',
     "![](", foto, '){width=100% style="border-radius: 12px;"}\n',
     ":::\n\n",
     '::: {.column style="width:75%; padding-left:30px;"}\n',

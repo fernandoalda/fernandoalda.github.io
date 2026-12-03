@@ -1,5 +1,6 @@
 ---
 title: ""
+pagetitle: "Genomic diversity"
 format:
    html:
       page-layout: full

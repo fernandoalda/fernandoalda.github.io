@@ -1,5 +1,6 @@
 ---
 title: ""
+pagetitle: "Join the lab"
 format:
    html:
       page-layout: full

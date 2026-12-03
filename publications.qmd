@@ -1,5 +1,6 @@
 ---
 title: ""
+pagetitle: "Publications"
 format:
  html:
   page-layout: full
@@ -24,7 +25,7 @@ pubs <- yaml::read_yaml("publications.yml")
 # Poner "Alda, F." en negrita (si no lo está ya)
 negrita <- function(a) gsub("(?<!\\*)Alda, F\\.", "**Alda, F.**", a, perl = TRUE)
 
-# Una referencia completa a partir de sus campos
+# Una referencia: texto a la izquierda, iconos de PDF y datos en columna a la derecha
 cita <- function(e, n) {
   titulo <- trimws(e[["title"]])
   fin <- if (grepl("[.?!]$", titulo)) "" else "."
@@ -35,10 +36,12 @@ cita <- function(e, n) {
   }
   if (!is.null(e[["doi"]]))  s <- paste0(s, " [doi:", e[["doi"]], "](https://doi.org/", e[["doi"]], ")")
   if (!is.null(e[["url"]]))  s <- paste0(s, " <", e[["url"]], ">")
-  if (!is.null(e[["pdf"]]))  s <- paste0(s, strrep("&nbsp;", 7), '[<i class="fa-solid fa-file-pdf"></i>](', e[["pdf"]], ')')
-  if (!is.null(e[["data"]])) s <- paste0(s, strrep("&nbsp;", 5), '[<i class="fa-solid fa-database"></i>](', e[["data"]], ')')
   if (!is.null(e[["note"]])) s <- paste0(s, " ", e[["note"]])
-  s
+
+  pdf  <- if (!is.null(e[["pdf"]]))  paste0('[[<i class="fa-solid fa-file-pdf"></i>](', e[["pdf"]], '){title="PDF"}]{.pub-slot}') else "[]{.pub-slot}"
+  data <- if (!is.null(e[["data"]])) paste0('[[<i class="fa-solid fa-database"></i>](', e[["data"]], '){title="Data"}]{.pub-slot}') else "[]{.pub-slot}"
+
+  paste0("::: {.pub}\n::: {.pub-text}\n", s, "\n:::\n\n::: {.pub-links}\n", pdf, " ", data, "\n:::\n:::\n")
 }
 
 # Lista numerada de una sección (la primera del fichero lleva el número más alto)
@@ -46,7 +49,7 @@ listar <- function(seccion) {
   lista <- Filter(function(e) !isTRUE(e[["hidden"]]), pubs[[seccion]])
   n <- length(lista)
   refs <- vapply(seq_len(n), function(i) cita(lista[[i]], n - i + 1), "")
-  cat(":::{.hanging-indent}\n", paste(refs, collapse = "\n\n"), "\n:::\n", sep = "")
+  cat(paste(refs, collapse = "\n"))
 }
 ```
 

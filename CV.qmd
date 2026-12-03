@@ -1,5 +1,6 @@
 ---
 title: ""
+pagetitle: "CV"
 format:
  html:
   page-layout: full

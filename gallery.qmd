@@ -1,5 +1,6 @@
 ---
 title: "Gallery"
+lightbox: true
 format:
   html:
     page-layout: full

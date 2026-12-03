@@ -1,5 +1,6 @@
 ---
 title: ""
+pagetitle: "Research"
 format:
   html:
     page-layout: full

@@ -5,11 +5,6 @@
   color-scheme: light only;
 }
 
-/* Navbar background color */
-.quarto-navbar-wrapper {
-  background-color: #4B7C8F;
-}
-
 /* Global text color */
 body {
   color: #585859;
@@ -76,7 +71,7 @@ main h4 {
 }
 
 #contact i {
-  color: #4B7C8F;
+  color: #3D7184;
   margin-right: 8px;
 }
 
@@ -100,4 +95,139 @@ main h4 {
   height: var(--alto-foto, 220px);
   object-fit: cover;      /* recorta los bordes para igualar la altura */
   border-radius: 6px;
+}
+
+
+/* ===================================================================
+   Últimas noticias en la portada
+   =================================================================== */
+.news-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  margin-top: 1rem;
+}
+
+.news-card {
+  border: 1px solid #eee;
+  border-radius: 12px;
+  background: #fafafa;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.news-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  margin: 0;
+}
+
+.news-card p {
+  margin-bottom: 0;
+}
+
+.news-card-sinfoto {
+  height: 160px;
+  background: #3D7184;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.news-card-sinfoto img {
+  width: 45%;
+  height: auto;
+  object-fit: contain;
+}
+
+.news-card-body {
+  padding: 1rem 1.1rem 1.2rem;
+  font-size: 0.95rem;
+}
+
+.news-card-body .news-date {
+  font-size: 0.85rem;
+  color: #888;
+  margin-bottom: 0.3rem;
+}
+
+.news-card-title {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.4rem !important;
+}
+
+.news-card-more {
+  display: block;
+  margin-top: 0.6rem !important;
+  font-size: 0.9rem;
+}
+
+/* ===================================================================
+   Publicaciones: referencia a la izquierda, iconos en columna a la derecha
+   =================================================================== */
+.pub {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+  margin-bottom: 1.1rem;
+}
+
+.pub-text {
+  flex: 1;
+}
+
+.pub-text p {
+  margin: 0;
+  padding-left: 2.2em;      /* sangría francesa: el número queda fuera */
+  text-indent: -2.2em;
+}
+
+.pub-links p {
+  margin: 0;
+  display: flex;
+  gap: 0.7rem;
+  padding-top: 0.15rem;
+}
+
+.pub-slot {
+  display: inline-block;
+  width: 1em;               /* hueco fijo: PDF siempre en la 1ª columna, datos en la 2ª */
+  text-align: center;
+}
+
+.pub-links a {
+  text-decoration: none;
+}
+
+/* ===================================================================
+   Pantallas pequeñas (móvil): columnas una debajo de otra
+   =================================================================== */
+@media (max-width: 767.98px) {
+  .columns {
+    display: block;
+  }
+
+  .column {
+    width: 100% !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    margin-bottom: 1rem;
+  }
+
+  /* Fotos de People: que no ocupen toda la pantalla */
+  .person-photo img {
+    max-width: 200px;
+  }
+
+  /* Portada: últimas noticias una debajo de otra */
+  .news-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .news-item {
+    padding: 1rem;
+  }
 }

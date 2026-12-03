@@ -11,6 +11,8 @@
 #    images:  una o varias fotos (file = ruta, alt = descripción breve)
 #    height:  altura en píxeles de las fotos cuando hay varias (por defecto 220)
 #    embed:   código para incrustar un post de Bluesky/X/YouTube
+#    thumbnail: foto para la tarjeta de la portada (si no se pone, usa la
+#             primera de "images"; si no hay ninguna, sale el logo del lab)
 #    hidden:  pon "hidden: true" para ocultar la noticia sin borrarla
 #
 #  Ojo: la sangría (espacios al inicio de línea) importa. Usa espacios,

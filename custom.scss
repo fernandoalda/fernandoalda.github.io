@@ -9,20 +9,23 @@
 $white: #fff !default;
 $black: #000 !default;
 
-$sandstone-blue: #325d88 !default;
-$bluegray: #c7d3e0 !default;
+$lab-blue: #3D7184 !default;     // azul del logo del laboratorio
+$lab-blue-light: #d6e5eb !default;
 $darker-green: #5a7a2b !default;
 $light-gray: #f1f3f5 !default;
 $mid-gray: #75776d !default;
 $darker-gray: #687178 !default;
 
 // Navbar
-$navbar-bg: $sandstone-blue !default;
-$navbar-fg: $bluegray !default;
+$navbar-bg: $lab-blue !default;
+$navbar-fg: $lab-blue-light !default;
 $navbar-hl: $white !default;
 
 // Links
-$link-color: $sandstone-blue !default;
+$link-color: $lab-blue !default;
+
+// Botones y elementos principales
+$primary: $lab-blue !default;
 
 // Code blocks
 $code-block-bg: $light-gray !default;
