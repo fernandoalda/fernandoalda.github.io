@@ -202,6 +202,49 @@ main h4 {
   text-decoration: none;
 }
 
+/* Insignias de Altmetric y Dimensions: pequeñas, en gris; color al pasar el ratón */
+.pub-links p {
+  align-items: flex-start;
+}
+
+.pub-badge {
+  width: 26px !important;
+  height: 26px;
+  filter: grayscale(1);
+  opacity: 0.6;
+  transition: filter 0.2s, opacity 0.2s;
+}
+
+.pub-badge:hover {
+  filter: none;
+  opacity: 1;
+}
+
+.pub-badge .altmetric-embed a {
+  display: block;
+  width: 26px;
+  height: 26px;
+}
+
+.pub-badge .altmetric-embed img {
+  width: 26px !important;
+  height: 26px !important;
+  max-width: none;
+}
+
+.pub-badge .__dimensions_badge_embed__ {
+  display: block;
+  width: 26px;
+  height: 26px;
+}
+
+.pub-badge .__dimensions_Badge_style_small_circle,
+.pub-badge .__dimensions_Badge_Image,
+.pub-badge .__dimensions_Badge_Image svg {
+  width: 26px !important;
+  height: 26px !important;
+}
+
 /* ===================================================================
    Pantallas pequeñas (móvil): columnas una debajo de otra
    =================================================================== */
@@ -229,5 +272,15 @@ main h4 {
 
   .news-item {
     padding: 1rem;
+  }
+
+  /* Publicaciones: iconos e insignias en una fila debajo de la referencia */
+  .pub {
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .pub-links p {
+    padding-left: 2.2em;
   }
 }

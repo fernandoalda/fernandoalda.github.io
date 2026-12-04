@@ -41,7 +41,16 @@ cita <- function(e, n) {
   pdf  <- if (!is.null(e[["pdf"]]))  paste0('[[<i class="fa-solid fa-file-pdf"></i>](', e[["pdf"]], '){title="PDF"}]{.pub-slot}') else "[]{.pub-slot}"
   data <- if (!is.null(e[["data"]])) paste0('[[<i class="fa-solid fa-database"></i>](', e[["data"]], '){title="Data"}]{.pub-slot}') else "[]{.pub-slot}"
 
-  paste0("::: {.pub}\n::: {.pub-text}\n", s, "\n:::\n\n::: {.pub-links}\n", pdf, " ", data, "\n:::\n:::\n")
+  # Insignias de Altmetric y Dimensions (solo si hay DOI; se ocultan solas si no hay datos)
+  if (!is.null(e[["doi"]])) {
+    alt <- paste0('<span class="pub-slot pub-badge"><span class="altmetric-embed" data-badge-type="donut" data-badge-popover="left" data-hide-no-mentions="true" data-doi="', e[["doi"]], '"></span></span>')
+    dim <- paste0('<span class="pub-slot pub-badge"><span class="__dimensions_badge_embed__" data-doi="', e[["doi"]], '" data-style="small_circle" data-hide-zero-citations="true" data-legend="hover-left"></span></span>')
+  } else {
+    alt <- '<span class="pub-slot pub-badge"></span>'
+    dim <- alt
+  }
+
+  paste0("::: {.pub}\n::: {.pub-text}\n", s, "\n:::\n\n::: {.pub-links}\n", pdf, " ", data, " ", alt, " ", dim, "\n:::\n:::\n")
 }
 
 # Lista numerada de una sección (la primera del fichero lleva el número más alto)
@@ -95,3 +104,7 @@ listar("popular")
 #| output: asis
 listar("datasets")
 ```
+
+<!-- Código de Altmetric y Dimensions para mostrar las insignias -->
+<script type="text/javascript" src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
