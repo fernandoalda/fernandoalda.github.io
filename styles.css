@@ -246,6 +246,16 @@ main h4 {
 }
 
 /* ===================================================================
+   People: todas las fotos cuadradas y del mismo tamaño
+   =================================================================== */
+.person-photo img {
+  width: 100% !important;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;          /* si una foto no es cuadrada, se recorta centrada */
+  object-position: center 30%;
+}
+
+/* ===================================================================
    Portada
    =================================================================== */
 .home-gap {
