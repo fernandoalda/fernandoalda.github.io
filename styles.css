@@ -310,7 +310,7 @@ main h4 {
     margin-top: 1.5rem;   /* separación antes de cada nueva línea */
   }
 
-  /* Portada en el móvil: más compacta, con foto, noticias y los peces al final */
+  /* Portada en el móvil: peces arriba, noticias y foto de los cipreses al final */
   .solo-movil {
     display: block;
   }
@@ -337,11 +337,8 @@ main h4 {
   }
 
   .home-banner img {
-    width: 100%;
-    height: 210px;
-    object-fit: cover;
-    object-position: center 60%;
-    border-radius: 12px;
+    display: block;
+    width: 100%;              /* los Geophagus, al ancho del texto */
   }
 
   .home-main {
@@ -353,10 +350,10 @@ main h4 {
     display: contents;
   }
 
-  .home-intro  { order: 1; }
-  .home-news   { order: 2; }
-  .home-fish   { order: 3; }
-  .home-spacer { display: none; }
+  .home-intro        { order: 1; }
+  .home-news         { order: 2; }
+  .home-bottom-photo { order: 3; }
+  .home-spacer       { display: none !important; }
 
   .home-intro h4 {
     font-size: 1.05rem;
@@ -374,9 +371,16 @@ main h4 {
     padding-bottom: 0.5rem;
   }
 
-  .home-fish img {
-    display: block;
-    width: 100% !important;   /* los Geophagus al final, a todo el ancho */
+  .home-fish {
+    display: none !important; /* en el móvil los Geophagus ya salen arriba */
+  }
+
+  .home-bottom-photo img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    object-position: center 60%;
+    border-radius: 12px;
     margin-top: 1.5rem;
   }
 
