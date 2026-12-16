@@ -16,14 +16,14 @@ page-footer:
 #### Welcome to the **Alda Lab** at the **Museo Nacional de Ciencias Naturales** [(MNCN-CSIC)](https://www.mncn.csic.es)
 :::
 
-<!-- Foto de cabecera: solo en el móvil -->
+<!-- Imagen de cabecera: solo en el móvil -->
 ::: {.solo-movil .home-banner}
-![](images/pictures/rivers/IMG_3016_web.jpg){fig-alt="Flooded cypress forest"}
+![](images/pictures/fishes/Geophagus_3_web.webp){fig-alt="Geophagus cichlids"}
 :::
 
 <div class="home-gap"></div>
 
-<!-- En el móvil, el orden es: presentación, últimas noticias y, al final, los peces -->
+<!-- En el móvil, el orden es: presentación, últimas noticias y, al final, la foto de los cipreses -->
 ::: {.home-main}
 
 ::: {.columns}
@@ -113,6 +113,11 @@ cat(":::\n")
 [All news →](news.qmd)
 :::
 
+:::
+
+<!-- Foto de cierre: solo en el móvil -->
+::: {.solo-movil .home-bottom-photo}
+![](images/pictures/rivers/IMG_3016_web.jpg){fig-alt="Flooded cypress forest"}
 :::
 
 :::
