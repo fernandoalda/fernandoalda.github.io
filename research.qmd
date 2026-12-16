@@ -63,7 +63,7 @@ format:
 :::
 
 :::{.column width="33%"}
-![](images/pictures/fishes/Net_Astyanax_sketch.png){width=70% style="display:block; margin-left:auto; margin-right:auto;"}
+![](images/pictures/fishes/Net_Astyanax_sketch_web.jpg){width=70% style="display:block; margin-left:auto; margin-right:auto;"}
 :::
 :::
 
