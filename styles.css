@@ -310,7 +310,7 @@ main h4 {
     margin-top: 1.5rem;   /* separación antes de cada nueva línea */
   }
 
-  /* Portada en el móvil: más compacta, con foto y sin los peces */
+  /* Portada en el móvil: más compacta, con foto, noticias y los peces al final */
   .solo-movil {
     display: block;
   }
@@ -374,8 +374,10 @@ main h4 {
     padding-bottom: 0.5rem;
   }
 
-  .home-fish {
-    display: none;         /* los Geophagus solo se ven en el ordenador */
+  .home-fish img {
+    display: block;
+    width: 100% !important;   /* los Geophagus al final, a todo el ancho */
+    margin-top: 1.5rem;
   }
 
   /* Publicaciones: iconos e insignias en una fila debajo de la referencia */
