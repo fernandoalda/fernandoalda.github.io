@@ -246,6 +246,17 @@ main h4 {
 }
 
 /* ===================================================================
+   Portada
+   =================================================================== */
+.home-gap {
+  height: 1.5rem;
+}
+
+.solo-movil {
+  display: none;
+}
+
+/* ===================================================================
    Pantallas pequeñas (móvil): columnas una debajo de otra
    =================================================================== */
 @media (max-width: 767.98px) {
@@ -297,6 +308,74 @@ main h4 {
 
   .research-lines > .columns:nth-child(1) > .column:not(:first-child) {
     margin-top: 1.5rem;   /* separación antes de cada nueva línea */
+  }
+
+  /* Portada en el móvil: más compacta, con foto y sin los peces */
+  .solo-movil {
+    display: block;
+  }
+
+  .solo-escritorio {
+    display: none;
+  }
+
+  .home-gap {
+    height: 0.5rem;
+  }
+
+  .home-hero img {
+    width: 85% !important;
+  }
+
+  .home-hero h4 {
+    font-size: 1.1rem;
+    margin-bottom: 0;
+  }
+
+  .home-banner {
+    margin: 1.25rem 0 1rem;
+  }
+
+  .home-banner img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    object-position: center 60%;
+    border-radius: 12px;
+  }
+
+  .home-main {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .home-main > .columns {
+    display: contents;
+  }
+
+  .home-intro  { order: 1; }
+  .home-news   { order: 2; }
+  .home-fish   { order: 3; }
+  .home-spacer { display: none; }
+
+  .home-intro h4 {
+    font-size: 1.05rem;
+  }
+
+  .home-buttons {
+    flex-direction: column;
+    align-items: center !important;
+    gap: 0.35rem !important;   /* botones más juntos */
+  }
+
+  .home-buttons a {
+    width: 220px;          /* los tres del mismo ancho, centrados */
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+
+  .home-fish {
+    display: none;         /* los Geophagus solo se ven en el ordenador */
   }
 
   /* Publicaciones: iconos e insignias en una fila debajo de la referencia */

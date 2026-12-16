@@ -8,19 +8,28 @@ page-footer:
 
 ---
 
-::: {.text-center}
+::: {.text-center .home-hero}
 ![](images/logos/AldaLab_logo_v2.png){width=60%}
 
-<br>
+<div class="home-gap"></div>
 
 #### Welcome to the **Alda Lab** at the **Museo Nacional de Ciencias Naturales** [(MNCN-CSIC)](https://www.mncn.csic.es)
 :::
- <br>
+
+<!-- Foto de cabecera: solo en el móvil -->
+::: {.solo-movil .home-banner}
+![](images/pictures/rivers/IMG_3016_web.jpg){fig-alt="Flooded cypress forest"}
+:::
+
+<div class="home-gap"></div>
+
+<!-- En el móvil, el orden es: presentación, últimas noticias y, al final, los peces -->
+::: {.home-main}
 
 ::: {.columns}
 
-::: {.column width="55%"}
- <br>
+::: {.column .home-intro width="55%"}
+<div class="home-gap solo-escritorio"></div>
 
 #### Our lab seeks to understand the **processes that generate and shape biodiversity**, focusing on the genomics and evolution of freshwater fishes.
 
@@ -30,7 +39,7 @@ page-footer:
  
 #### We welcome students and researchers interested in exploring opportunities to [join](join.qmd) the lab. If you have any questions, feel free to [get in touch](contact.qmd)!
 
-<div class="d-flex flex-wrap align-items-center gap-2" style="margin-top: 1.5rem;">
+<div class="d-flex flex-wrap align-items-center gap-2 home-buttons" style="margin-top: 1.5rem;">
   <a href="research.qmd" class="btn btn-sm px-3 text-decoration-none shadow-sm" style="background-color: #3D7184; color: #ffffff; border-radius: 6px; font-weight: 500;">Explore our Research</a>
   
   <a href="join.qmd" class="btn btn-sm px-3 text-decoration-none" style="background-color: #d6e5eb; color: #3D7184; border: 1px solid #3D7184; border-radius: 6px; font-weight: 500;">Join the Lab</a>
@@ -40,15 +49,17 @@ page-footer:
 
 :::
 
-::: {.column width="5%"}
+::: {.column .home-spacer width="5%"}
 :::
 
-::: {.column width="40%"}
+::: {.column .home-fish width="40%"}
 ![](images/pictures/fishes/Geophagus_3_web.webp){width=100%}
 :::
 
 
 :::
+
+::: {.home-news}
 
 <br>
 
@@ -86,7 +97,7 @@ cat("::: {.news-cards}\n")
 for (n in news) {
   foto <- if (!is.null(n[["thumbnail"]])) n[["thumbnail"]] else if (length(n[["images"]]) > 0) n[["images"]][[1]][["file"]] else NULL
   cabecera <- if (!is.null(foto)) paste0("![](", foto, ")") else
-    "::: {.news-card-sinfoto}\n![](images/logos/Lab_logo_basic2_webnavbar_v2.png)\n:::"
+    "::: {.news-card-sinfoto}\n![](images/logos/Lab_logo_fish_white.png)\n:::"
   cat("::: {.news-card}\n", cabecera, "\n\n",
       "::: {.news-card-body}\n",
       '<div class="news-date">', formatear_fecha(n[["date"]]), "</div>\n\n",
@@ -100,6 +111,10 @@ cat(":::\n")
 
 ::: {.text-end}
 [All news →](news.qmd)
+:::
+
+:::
+
 :::
 
 <br><br>
