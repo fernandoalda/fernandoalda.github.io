@@ -15,7 +15,7 @@ format:
 :::
 
 :::{.column width="50%"}
-![](images/pictures/FA-GBE-CoverArt-v2.jpg){width=90%}
+![](images/pictures/FA-GBE-CoverArt-v2_web.jpg){width=90%}
 :::
 :::
 

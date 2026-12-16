@@ -62,7 +62,7 @@ listar <- function(seccion) {
 }
 ```
 
-![](images/pictures/rivers/P7160478_crop.jpg){width=100% style="height: 340px; object-fit: cover;   object-position:bottom;"}
+![](images/pictures/rivers/P7160478_crop_web.jpg){width=100% style="height: 340px; object-fit: cover;   object-position:bottom;"}
 
 
 ## Articles
@@ -74,7 +74,7 @@ listar("articles")
 ```
 
 ::: {.text-center}
-![](images/pictures/fishes/Ituglanis_metae_P7140454_2.png){width=50%}
+![](images/pictures/fishes/Ituglanis_metae_P7140454_2_web.webp){width=50%}
 :::
 
 ## Books & Book Chapters
@@ -94,7 +94,7 @@ listar("popular")
 ```
 
 ::: {.text-center}
-![](images/pictures/fishes/Vandellia3.png){width=50%}
+![](images/pictures/fishes/Vandellia3_web.webp){width=50%}
 :::
 
 ## Datasets

@@ -44,7 +44,7 @@ page-footer:
 :::
 
 ::: {.column width="40%"}
-![](images/pictures/fishes/Geophagus_3.png){width=100%}
+![](images/pictures/fishes/Geophagus_3_web.webp){width=100%}
 :::
 
 
@@ -106,7 +106,7 @@ cat(":::\n")
 
 
 ::: {.text-center}
-![](images/logos/logo_csic_mncn.png){width=80%}
+![](images/logos/logo_csic_mncn_web.webp){width=80%}
 :::
 
 ::: {.text-center .text-muted .small}

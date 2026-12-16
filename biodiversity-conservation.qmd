@@ -13,7 +13,7 @@ editor: visual
 :::
 
 ::: {.column width="45%"}
-![](images/pictures/fieldwork/Untitled.001.jpeg){width="90%"} ![](images/pictures/BOLD_BSFFA_map.png){width="90%"}
+![](images/pictures/fieldwork/Untitled.001.jpeg){width="90%"} ![](images/pictures/BOLD_BSFFA_map_web.webp){width="90%"}
 :::
 :::::
 
@@ -25,7 +25,7 @@ editor: visual
 :::
 
 ::: {.column width="45%"}
-![](/images/pictures/Hawaii_colonization_times.png){width="100%"}
+![](/images/pictures/Hawaii_colonization_times_web.webp){width="100%"}
 :::
 :::::
 
@@ -37,7 +37,7 @@ editor: visual
 :::
 
 ::: {.column width="30%"}
-![](/images/logos/logo_invamibio_white.png){width="100%"}
+![](/images/logos/logo_invamibio_white_web.webp){width="100%"}
 
 ![](/images/pictures/core-transient-microbiome.png){width="100%"}
 :::

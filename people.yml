@@ -18,7 +18,7 @@
 current:
   - name: "Fernando Alda"
     role: "Principal Investigator"
-    photo: "images/people/IMG_5739_sq.png"
+    photo: "images/people/IMG_5739_sq_web.webp"
     bio: |
       Fernando is broadly interested in the processes that generate and maintain biological diversity across species and landscapes. His work examines the influence of ecological and geological factors on genetic variation and speciation, spanning levels from genomes to entire ecosystems.
 
@@ -52,7 +52,7 @@ past:
 
   - name: "Sebastian Jimenez"
     role: "Undergraduate Student (2022–2023)"
-    photo: "images/people/SebastianJimenez.png"
+    photo: "images/people/SebastianJimenez_web.webp"
     bio: |
       Sebastian was an honors undergraduate student working on the characterization and phylogenetic inference of complete mitochondrial genomes of Congo River lamprologine cichlids. Sebastian is now a senior at the University of Tennessee at Chattanooga.
 

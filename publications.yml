@@ -28,10 +28,11 @@ articles:
   - authors: "Torgersen, K. T.^†^, Alda, F.^†^, Waltz, B. T., Ribeiro da Silva, L. R., Bernt, M. J., Cassin-Sackett, L., Chakrabarty, P., Albert, J. S."
     year: 2026
     title: "Phylogenomic relationships and species delimitation in a diverse clade of Amazonian electric fishes reveal deep phenotypic conservatism and superficial homoplasy"
-    journal: "Available at SSRN"
-    details: "7333700"
-    doi: "10.2139/ssrn.7333700"
+    journal: "Molecular Phylogenetics and Evolution"
+    details: "108797"
+    doi: "10.1016/j.ympev.2026.108797"
     note: "^†^equal authorship"
+    data: "https://doi.org/10.5281/zenodo.21216989"
 
   - authors: "Elías, D. J., Alda, F., Betancourt-Resendes, I., Díaz-Flores, A., Domínguez-Domínguez, O., Rodríguez-Machado, S., Velásquez-Velásquez, E., Piller, K. R., Matamoros, W. A., Mochel, S. F., Swagel, K. A., Chakrabarty, P., McMahan, C. D."
     year: 2026
@@ -148,7 +149,7 @@ articles:
     title: "High levels of population genetic differentiation in the American crocodile *(Crocodylus acutus)*"
     journal: "PLoS ONE"
     details: "15(7), e0235288"
-    doi: "10.21203/rs.2.16265/v1"
+    doi: "10.1371/journal.pone.0235288"
     pdf: "pdfs/Rossietal(2020)PLoSOne.High levels of population genetic differentiation in the American crocodile Crocodylus acutus.pdf"
 
   - authors: "García, J. T., Domínguez-Villaseñor, J., Alda, F., Calero-Riestra, M., Pérez Olea, P., Fargallo, J. A., Martínez-Padilla, J., Herranz, J., Oñate, J. J., Santamaría, A., Motro, Y., Attie, C., Bretagnolle, V., Delibes, J., & Viñuela, J."

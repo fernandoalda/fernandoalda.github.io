@@ -6,7 +6,7 @@ format:
       page-layout: full
 ---
 
-![](images/pictures/fieldwork/P7190530.jpg){width=100% style="height: 320px; object-fit: cover;   object-position:bottom;"}
+![](images/pictures/fieldwork/P7190530_web.jpg){width=100% style="height: 320px; object-fit: cover;   object-position:bottom;"}
 
 ### Interested in joining the lab?
 

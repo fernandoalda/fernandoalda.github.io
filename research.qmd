@@ -6,7 +6,7 @@ format:
     page-layout: full
 ---
 
-![](images/pictures/rivers/DSCN3361_crop.JPG){width=100% style="height: 320px; object-fit: cover;   object-position:bottom;"}
+![](images/pictures/rivers/DSCN3361_crop_web.jpg){width=100% style="height: 320px; object-fit: cover;   object-position:bottom;"}
 
 ## Research Interests
 
@@ -40,26 +40,26 @@ format:
 :::{.columns}
 
 :::{.column width="33%"}
-![](images/pictures/Trees_Lamprologus.png){width=100%}
+![](images/pictures/Trees_Lamprologus_web.webp){width=100%}
 :::
 
 :::{.column width="33%"}
-![](images/pictures/Trees_Heroini.png){width=100%}
+![](images/pictures/Trees_Heroini_web.webp){width=100%}
 :::
 
 :::{.column width="33%"}
-![](images/pictures/CentralAmerica_Astyanax.png){width=100%}
+![](images/pictures/CentralAmerica_Astyanax_web.webp){width=100%}
 :::
 :::
 
 :::{.columns}
 
 :::{.column width="33%"}
-![](images/pictures/fishes/Hand_Lamprologus_sq.png){width=100%}
+![](images/pictures/fishes/Hand_Lamprologus_sq_web.webp){width=100%}
 :::
 
 :::{.column width="33%"}
-![](images/pictures/fishes/Chuco_Thorichthys.png){width=80% style="display:block; margin-left:auto; margin-right:auto;"}
+![](images/pictures/fishes/Chuco_Thorichthys_web.webp){width=80% style="display:block; margin-left:auto; margin-right:auto;"}
 :::
 
 :::{.column width="33%"}

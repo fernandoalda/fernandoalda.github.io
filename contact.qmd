@@ -4,7 +4,7 @@ about:
   id: contact
   template: solana
   # image-shape: round
-  image: images/people/IMG_5739.jpg
+  image: images/people/IMG_5739_web.jpg
   image-width: 220px
 # page-layout: full
 ---
@@ -38,5 +38,5 @@ about:
 <br>
 
 ::: {.text-center}
-![](images/logos/logo_csic_mncn.png){width=80%}
+![](images/logos/logo_csic_mncn_web.webp){width=80%}
 :::
