@@ -274,6 +274,31 @@ main h4 {
     padding: 1rem;
   }
 
+  /* Research: cada línea de investigación seguida de sus dos imágenes
+     (en el ordenador siguen en tres filas: textos, árboles/mapa, peces) */
+  .research-lines {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .research-lines > .columns {
+    display: contents;
+  }
+
+  .research-lines > .columns:nth-child(1) > .column:nth-child(1) { order: 1; }
+  .research-lines > .columns:nth-child(2) > .column:nth-child(1) { order: 2; }
+  .research-lines > .columns:nth-child(3) > .column:nth-child(1) { order: 3; }
+  .research-lines > .columns:nth-child(1) > .column:nth-child(2) { order: 4; }
+  .research-lines > .columns:nth-child(2) > .column:nth-child(2) { order: 5; }
+  .research-lines > .columns:nth-child(3) > .column:nth-child(2) { order: 6; }
+  .research-lines > .columns:nth-child(1) > .column:nth-child(3) { order: 7; }
+  .research-lines > .columns:nth-child(2) > .column:nth-child(3) { order: 8; }
+  .research-lines > .columns:nth-child(3) > .column:nth-child(3) { order: 9; }
+
+  .research-lines > .columns:nth-child(1) > .column:not(:first-child) {
+    margin-top: 1.5rem;   /* separación antes de cada nueva línea */
+  }
+
   /* Publicaciones: iconos e insignias en una fila debajo de la referencia */
   .pub {
     flex-direction: column;

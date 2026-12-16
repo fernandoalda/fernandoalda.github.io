@@ -16,6 +16,8 @@ format:
 <br>
 
 ## Main Research Lines
+::: {.research-lines}
+
 :::{.columns}
 
 :::{.column width="33%"}
@@ -64,6 +66,9 @@ format:
 ![](images/pictures/fishes/Net_Astyanax_sketch.png){width=70% style="display:block; margin-left:auto; margin-right:auto;"}
 :::
 :::
+
+:::
+
 ---
 
 
