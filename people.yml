@@ -32,14 +32,15 @@ current:
 
   - name: "Carmela Sánchez Conde"
     role: "Master's Student (2026–)"
-    hidden: true
+    photo: "images/people/CarmelaSanchezConde_sq.jpg"
+    hidden: false
     bio: |
       Carmela is an MSc student at the Universidad Internacional Menéndez Pelayo. Her research compares the diversity and community composition of prokaryotes and endoparasites in fecal samples from populations of specialist and generalist carnivores in Spain.
 
   - name: "Óscar García Escrihuela"
     role: "Lab Technician"
     photo: "images/people/OscarGarcia.jpg"
-    hidden: true
+    hidden: false
     bio: |
       Óscar holds an MSc in Genetics and Genomics. He is a lab technician and research assistant doing molecular work and metabarcoding data analysis.
 
