@@ -110,5 +110,5 @@ cat(":::\n")
 :::
 
 ::: {.text-center .text-muted .small}
-Alda Lab • Museo Nacional de Ciencias Naturales (MNCN-CSIC) • Madrid, Spain • [Site map](sitemap.qmd)
+© 2026 Alda Lab • Museo Nacional de Ciencias Naturales (MNCN-CSIC) • Madrid, Spain • [Site map](sitemap.qmd)
 :::
