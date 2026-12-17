@@ -26,7 +26,8 @@ current:
 
   - name: "José María Morales"
     role: "Master's Student (2026–)"
-    hidden: true
+    photo: "images/people/ChemaMorales_sq.jpg"
+    hidden: false
     bio: |
       Chema is an MSc student at the Universidad Internacional Menéndez Pelayo. His thesis investigates tissue-specific gene expression in Neotropical electric fishes (Gymnotiformes), comparing patterns across populations and taxonomic groups, from species to families.
 
